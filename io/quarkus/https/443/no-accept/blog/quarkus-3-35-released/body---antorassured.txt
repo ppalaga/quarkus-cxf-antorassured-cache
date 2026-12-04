@@ -30,10 +30,6 @@
   form-action 'none';
   font-src 'self' https://use.fontawesome.com https://fonts.gstatic.com;" />
     <script src="/assets/javascript/highlight.pack.js" type="text/javascript"></script>
-    <META HTTP-EQUIV='X-XSS-Protection' CONTENT="1; mode=block">
-    <META HTTP-EQUIV='X-Content-Type-Options' CONTENT="nosniff">
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="We released Quarkus 3.35, which comes with JAR tree-shaking, Profile-Guided Optimization for native builds, Semeru AOT support, @Transactional support for Hibernate Reactive, and several other improvements.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@QuarkusIO">
@@ -46,7 +42,7 @@
     <link rel="shortcut icon" type="image/png" href="/favicon.ico" >
     <link rel="stylesheet" href="/guides/stylesheet/config.css" />
     <script type="module" src="/static/bundle/app-UNQQD6ED.js"></script>
-      <link rel="stylesheet" href="/static/bundle/app-63KZGM2H.css" />
+      <link rel="stylesheet" href="/static/bundle/app-ZVWIIDQN.css" />
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css" crossorigin="anonymous">
     <link rel="alternate" type="application/rss+xml"  href="/feed.xml" title="Quarkus - Supersonic Subatomic Java">
 
@@ -79,7 +75,7 @@
     </label>
     <ul id="menu" class="menu">
       <li class="dropdown">
-        <span href="#">Why<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Why<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/about" class="">WHAT IS QUARKUS?</a></li>
           <li><a href="/developer-joy" class="">DEVELOPER JOY</a></li>
@@ -89,14 +85,14 @@
           <li><a href="/versatility" class="">VERSATILITY</a></li>
           <li><a href="/container-first" class="">CONTAINER FIRST</a></li>
           <li class="tertiarydropdown">
-            <span href="#">USING SPRING?<i class="fas fa-chevron-down"></i></span>
+            <span>USING SPRING?<i class="fas fa-chevron-down"></i></span>
             <ul class="tertiarymenu">
               <li><a href="/spring" class="">SPRING OVERVIEW</a></li>
               <li><a href="/spring/migrate/" class="">MIGRATE TO QUARKUS</a></li>
             </ul>
           </li>
           <li class="tertiarydropdown">
-            <span href="#">AI<i class="fas fa-chevron-down"></i></span>
+            <span>AI<i class="fas fa-chevron-down"></i></span>
             <ul class="tertiarymenu">
               <li><a href="/ai" class="">AI OVERVIEW</a></li>
               <li><a href="/java-for-ai" class="">JAVA FOR AI</a></li>
@@ -107,7 +103,7 @@
         </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Learn<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Learn<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/get-started" class="">GET STARTED</a></li>
           <li><a href="/guides" class="">DOCUMENTATION</a></li>
@@ -121,7 +117,7 @@
           </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Extensions<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Extensions<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <!-- Note that quarkus.io is hardcoded here, because it is the only url which supports extensions -->
           <li><a href="https://quarkus.io/extensions/" class="">BROWSE EXTENSIONS</a></li>
@@ -131,7 +127,7 @@
         </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Community<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Community<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/support/" class="">SUPPORT</a></li>
           <li><a href="/blog" class="active">BLOG</a></li>
@@ -148,7 +144,7 @@
         <a href="https://code.quarkus.io" class="button-cta secondary white">START CODING</a>
       </li>
       <li class="dropdown">
-        <span href="/language/"><div class="fas fa-globe langicon"></div><i class="fas fa-chevron-down"></i></span>
+        <span><i class="fas fa-globe langicon"></i><i class="fas fa-chevron-down"></i></span>
         <ul class="submenu">
           <li><a href="https://quarkus.io/blog/quarkus-3-35-released/" >OFFICIAL (ENGLISH)</a></li>
           <li><a href="https://pt.quarkus.io/blog/quarkus-3-35-released/">PORTUGUÊS (BR)</a></li>
@@ -443,10 +439,10 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>                    </div>
                     <div class="width-12-12"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-3-35-released/&title=Quarkus 3.35 - JAR tree-shaking, PGO for native, Semeru AOT, @Transactional for Hibernate Reactive, and more" rel="nofollow" target="_blank" title="Share on LinkedIn">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkus-3-35-released/&title=Quarkus%203.35%20-%20JAR%20tree-shaking%2C%20PGO%20for%20native%2C%20Semeru%20AOT%2C%20%40Transactional%20for%20Hibernate%20Reactive%2C%20and%20more" rel="nofollow" target="_blank" title="Share on LinkedIn">
     <i class="fa-brands fa-linkedin fa-xl"></i>
   </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus 3.35 - JAR tree-shaking, PGO for native, Semeru AOT, @Transactional for Hibernate Reactive, and more&url=https://quarkus.io/blog/quarkus-3-35-released/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+  <a class="share-x" href="https://x.com/intent/tweet?text=Quarkus%203.35%20-%20JAR%20tree-shaking%2C%20PGO%20for%20native%2C%20Semeru%20AOT%2C%20%40Transactional%20for%20Hibernate%20Reactive%2C%20and%20more&url=https://quarkus.io/blog/quarkus-3-35-released/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
     <i class="fa-brands fa-square-x-twitter fa-xl"></i>
   </a>
   <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkus-3-35-released/" rel="nofollow" target="_blank" title="Share on Facebook">
@@ -455,7 +451,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-35-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#b38cc0c6d1d9d6d0c78ee2c6d2c1d8c6c093809d8086939e93f9f2e193c7c1d6d69ec0dbd2d8daddd49f93e3f4fc93d5dcc193ddd2c7dac5d69f93e0d6ded6c1c693f2fce79f93f3e7c1d2ddc0d2d0c7dadcddd2df93d5dcc193fbdad1d6c1ddd2c7d693e1d6d2d0c7dac5d69f93d2ddd793dedcc1d695d2dec388d1dcd7ca8ee2c6d2c1d8c6c093809d8086939e93f9f2e193c7c1d6d69ec0dbd2d8daddd49f93e3f4fc93d5dcc193ddd2c7dac5d69f93e0d6ded6c1c693f2fce79f93f3e7c1d2ddc0d2d0c7dadcddd2df93d5dcc193fbdad1d6c1ddd2c7d693e1d6d2d0c7dac5d69f93d2ddd793dedcc1d693dbc7c7c3c0899c9cc2c6d2c1d8c6c09ddadc9cd1dfdcd49cc2c6d2c1d8c6c09e809e80869ec1d6dfd6d2c0d6d79c" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#c6f9b5b3a4aca3a5b2fb97b3a7b4adb3b5e3f4f6f5e8f5f3e3f4f6ebe3f4f68c8794e3f4f6b2b4a3a3ebb5aea7adafa8a1e3f485e3f4f6968189e3f4f6a0a9b4e3f4f6a8a7b2afb0a3e3f485e3f4f695a3aba3b4b3e3f4f6878992e3f485e3f4f6e3f2f692b4a7a8b5a7a5b2afa9a8a7aae3f4f6a0a9b4e3f4f68eafa4a3b4a8a7b2a3e3f4f694a3a7a5b2afb0a3e3f485e3f4f6a7a8a2e3f4f6aba9b4a3e0a7abb6fda4a9a2bffb97b3a7b4adb3b5e3f4f6f5e8f5f3e3f4f6ebe3f4f68c8794e3f4f6b2b4a3a3ebb5aea7adafa8a1e3f485e3f4f6968189e3f4f6a0a9b4e3f4f6a8a7b2afb0a3e3f485e3f4f695a3aba3b4b3e3f4f6878992e3f485e3f4f6e3f2f692b4a7a8b5a7a5b2afa9a8a7aae3f4f6a0a9b4e3f4f68eafa4a3b4a8a7b2a3e3f4f694a3a7a5b2afb0a3e3f485e3f4f6a7a8a2e3f4f6aba9b4a3e3f4f6aeb2b2b6b5fce9e9b7b3a7b4adb3b5e8afa9e9a4aaa9a1e9b7b3a7b4adb3b5ebf5ebf5f3ebb4a3aaa3a7b5a3a2e9" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

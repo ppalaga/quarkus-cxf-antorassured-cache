@@ -30,10 +30,6 @@
   form-action 'none';
   font-src 'self' https://use.fontawesome.com https://fonts.gstatic.com;" />
     <script src="/assets/javascript/highlight.pack.js" type="text/javascript"></script>
-    <META HTTP-EQUIV='X-XSS-Protection' CONTENT="1; mode=block">
-    <META HTTP-EQUIV='X-Content-Type-Options' CONTENT="nosniff">
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="A description of the new Quarkiverse and SmallRye release process.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@QuarkusIO">
@@ -46,7 +42,7 @@
     <link rel="shortcut icon" type="image/png" href="/favicon.ico" >
     <link rel="stylesheet" href="/guides/stylesheet/config.css" />
     <script type="module" src="/static/bundle/app-UNQQD6ED.js"></script>
-      <link rel="stylesheet" href="/static/bundle/app-63KZGM2H.css" />
+      <link rel="stylesheet" href="/static/bundle/app-ZVWIIDQN.css" />
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css" crossorigin="anonymous">
     <link rel="alternate" type="application/rss+xml"  href="/feed.xml" title="Quarkus - Supersonic Subatomic Java">
 
@@ -79,7 +75,7 @@
     </label>
     <ul id="menu" class="menu">
       <li class="dropdown">
-        <span href="#">Why<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Why<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/about" class="">WHAT IS QUARKUS?</a></li>
           <li><a href="/developer-joy" class="">DEVELOPER JOY</a></li>
@@ -89,14 +85,14 @@
           <li><a href="/versatility" class="">VERSATILITY</a></li>
           <li><a href="/container-first" class="">CONTAINER FIRST</a></li>
           <li class="tertiarydropdown">
-            <span href="#">USING SPRING?<i class="fas fa-chevron-down"></i></span>
+            <span>USING SPRING?<i class="fas fa-chevron-down"></i></span>
             <ul class="tertiarymenu">
               <li><a href="/spring" class="">SPRING OVERVIEW</a></li>
               <li><a href="/spring/migrate/" class="">MIGRATE TO QUARKUS</a></li>
             </ul>
           </li>
           <li class="tertiarydropdown">
-            <span href="#">AI<i class="fas fa-chevron-down"></i></span>
+            <span>AI<i class="fas fa-chevron-down"></i></span>
             <ul class="tertiarymenu">
               <li><a href="/ai" class="">AI OVERVIEW</a></li>
               <li><a href="/java-for-ai" class="">JAVA FOR AI</a></li>
@@ -107,7 +103,7 @@
         </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Learn<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Learn<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/get-started" class="">GET STARTED</a></li>
           <li><a href="/guides" class="">DOCUMENTATION</a></li>
@@ -121,7 +117,7 @@
           </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Extensions<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Extensions<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <!-- Note that quarkus.io is hardcoded here, because it is the only url which supports extensions -->
           <li><a href="https://quarkus.io/extensions/" class="">BROWSE EXTENSIONS</a></li>
@@ -131,7 +127,7 @@
         </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Community<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Community<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/support/" class="">SUPPORT</a></li>
           <li><a href="/blog" class="active">BLOG</a></li>
@@ -148,7 +144,7 @@
         <a href="https://code.quarkus.io" class="button-cta secondary white">START CODING</a>
       </li>
       <li class="dropdown">
-        <span href="/language/"><div class="fas fa-globe langicon"></div><i class="fas fa-chevron-down"></i></span>
+        <span><i class="fas fa-globe langicon"></i><i class="fas fa-chevron-down"></i></span>
         <ul class="submenu">
           <li><a href="https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/" >OFFICIAL (ENGLISH)</a></li>
           <li><a href="https://pt.quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/">PORTUGUÊS (BR)</a></li>
@@ -252,7 +248,7 @@ The artifacts are signed and pushed to Maven Central.</p>
 </div>
 <div class="imageblock center text-center">
 <div class="content">
-<img src="/assets/images/posts/release_process/original-release-process.webp" alt="The release process used by Quarkiverse and SmallRye">
+<img src="original-release-process.webp" alt="The release process used by Quarkiverse and SmallRye">
 </div>
 </div>
 <div class="paragraph">
@@ -270,7 +266,7 @@ The artifacts are signed and pushed to Maven Central.</p>
 </div>
 <div class="imageblock center text-center">
 <div class="content">
-<img src="/assets/images/posts/release_process/flaw.webp" alt="The flaw in the release process">
+<img src="flaw.webp" alt="The flaw in the release process">
 </div>
 </div>
 <div class="paragraph">
@@ -340,7 +336,7 @@ Crucially, the repository with the source code no longer has access to organizat
 </div>
 <div class="imageblock center text-center">
 <div class="content">
-<img src="/assets/images/posts/release_process/new-release-process.webp" alt="The new release process">
+<img src="new-release-process.webp" alt="The new release process">
 </div>
 </div>
 <div class="paragraph">
@@ -542,10 +538,10 @@ The new release process simply wouldn’t have been possible without his reactiv
 </div>
 </div>                    </div>
                     <div class="width-12-12"><div class="share-page">
-  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/&title=Strengthening the Release Process for Quarkiverse and SmallRye" rel="nofollow" target="_blank" title="Share on LinkedIn">
+  <a class="share-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&url=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/&title=Strengthening%20the%20Release%20Process%20for%20Quarkiverse%20and%20SmallRye" rel="nofollow" target="_blank" title="Share on LinkedIn">
     <i class="fa-brands fa-linkedin fa-xl"></i>
   </a>
-  <a class="share-x" href="https://x.com/intent/tweet?text=Strengthening the Release Process for Quarkiverse and SmallRye&url=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
+  <a class="share-x" href="https://x.com/intent/tweet?text=Strengthening%20the%20Release%20Process%20for%20Quarkiverse%20and%20SmallRye&url=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/&via=quarkusio&related=quarkusio" rel="nofollow" target="_blank" title="Share on X">
     <i class="fa-brands fa-square-x-twitter fa-xl"></i>
   </a>
   <a class="share-facebook" href="https://facebook.com/sharer.php?u=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/" rel="nofollow" target="_blank" title="Share on Facebook">
@@ -554,7 +550,7 @@ The new release process simply wouldn’t have been possible without his reactiv
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkiverse-and-smallrye-new-release-process/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#17286462757d7274632a446365727970637f72797e797037637f723745727b7276647237476578747264643771786537466276657c7e61726564723776797337447a767b7b456e7231767a672c7578736e2a446365727970637f72797e797037637f723745727b7276647237476578747264643771786537466276657c7e61726564723776797337447a767b7b456e72377f636367642d3838666276657c6264397e7838757b787038666276657c7e61726564723a7679733a647a767b7b656e723a7972603a65727b727664723a6765787472646438" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#dae5a9afb8b0bfb9aee789aea8bfb4bdaeb2bfb4b3b4bdffe8eaaeb2bfffe8ea88bfb6bfbba9bfffe8ea8aa8b5b9bfa9a9ffe8eabcb5a8ffe8ea8bafbba8b1b3acbfa8a9bfffe8eabbb4beffe8ea89b7bbb6b688a3bffcbbb7aae1b8b5bea3e789aea8bfb4bdaeb2bfb4b3b4bdffe8eaaeb2bfffe8ea88bfb6bfbba9bfffe8ea8aa8b5b9bfa9a9ffe8eabcb5a8ffe8ea8bafbba8b1b3acbfa8a9bfffe8eabbb4beffe8ea89b7bbb6b688a3bfffe8eab2aeaeaaa9e0f5f5abafbba8b1afa9f4b3b5f5b8b6b5bdf5abafbba8b1b3acbfa8a9bff7bbb4bef7a9b7bbb6b6a8a3bff7b4bfadf7a8bfb6bfbba9bff7aaa8b5b9bfa9a9f5" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

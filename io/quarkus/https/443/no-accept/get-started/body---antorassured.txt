@@ -30,10 +30,6 @@
   form-action 'none';
   font-src 'self' https://use.fontawesome.com https://fonts.gstatic.com;" />
     <script src="/assets/javascript/highlight.pack.js" type="text/javascript"></script>
-    <META HTTP-EQUIV='X-XSS-Protection' CONTENT="1; mode=block">
-    <META HTTP-EQUIV='X-Content-Type-Options' CONTENT="nosniff">
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Quarkus is a Java framework for building fast, efficient, cloud-native applications. It is Kubernetes-native, supports JVM and native executable deployments, provides live reload and delightful developer tooling, integrates with Jakarta and MicroProfile standards, and offers extensions for databases, messaging, security, observability and AI.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@QuarkusIO">
@@ -46,7 +42,7 @@
     <link rel="shortcut icon" type="image/png" href="/favicon.ico" >
     <link rel="stylesheet" href="/guides/stylesheet/config.css" />
     <script type="module" src="/static/bundle/app-UNQQD6ED.js"></script>
-      <link rel="stylesheet" href="/static/bundle/app-63KZGM2H.css" />
+      <link rel="stylesheet" href="/static/bundle/app-ZVWIIDQN.css" />
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css" crossorigin="anonymous">
     <link rel="alternate" type="application/rss+xml"  href="/feed.xml" title="Quarkus - Supersonic Subatomic Java">
 
@@ -79,7 +75,7 @@
     </label>
     <ul id="menu" class="menu">
       <li class="dropdown">
-        <span href="#">Why<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Why<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/about" class="">WHAT IS QUARKUS?</a></li>
           <li><a href="/developer-joy" class="">DEVELOPER JOY</a></li>
@@ -89,14 +85,14 @@
           <li><a href="/versatility" class="">VERSATILITY</a></li>
           <li><a href="/container-first" class="">CONTAINER FIRST</a></li>
           <li class="tertiarydropdown">
-            <span href="#">USING SPRING?<i class="fas fa-chevron-down"></i></span>
+            <span>USING SPRING?<i class="fas fa-chevron-down"></i></span>
             <ul class="tertiarymenu">
               <li><a href="/spring" class="">SPRING OVERVIEW</a></li>
               <li><a href="/spring/migrate/" class="">MIGRATE TO QUARKUS</a></li>
             </ul>
           </li>
           <li class="tertiarydropdown">
-            <span href="#">AI<i class="fas fa-chevron-down"></i></span>
+            <span>AI<i class="fas fa-chevron-down"></i></span>
             <ul class="tertiarymenu">
               <li><a href="/ai" class="">AI OVERVIEW</a></li>
               <li><a href="/java-for-ai" class="">JAVA FOR AI</a></li>
@@ -107,7 +103,7 @@
         </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Learn<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Learn<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/get-started" class="active">GET STARTED</a></li>
           <li><a href="/guides" class="">DOCUMENTATION</a></li>
@@ -121,7 +117,7 @@
           </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Extensions<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Extensions<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <!-- Note that quarkus.io is hardcoded here, because it is the only url which supports extensions -->
           <li><a href="https://quarkus.io/extensions/" class="">BROWSE EXTENSIONS</a></li>
@@ -131,7 +127,7 @@
         </ul>
       </li>
       <li class="dropdown">
-        <span href="#">Community<i class="fas fa-chevron-down firsti"></i></span>
+        <span>Community<i class="fas fa-chevron-down firsti"></i></span>
         <ul class="submenu">
           <li><a href="/support/" class="">SUPPORT</a></li>
           <li><a href="/blog" class="">BLOG</a></li>
@@ -148,7 +144,7 @@
         <a href="https://code.quarkus.io" class="button-cta secondary white">START CODING</a>
       </li>
       <li class="dropdown">
-        <span href="/language/"><div class="fas fa-globe langicon"></div><i class="fas fa-chevron-down"></i></span>
+        <span><i class="fas fa-globe langicon"></i><i class="fas fa-chevron-down"></i></span>
         <ul class="submenu">
           <li><a href="https://quarkus.io/get-started/" >OFFICIAL (ENGLISH)</a></li>
           <li><a href="https://pt.quarkus.io/get-started/">PORTUGUÊS (BR)</a></li>
@@ -279,7 +275,6 @@ public class GreetingResource {
           <p class="title">Building Native Executables</p>
           <div class="description">Build native executables with GraalVM or Mandrel.</div>
         </div>
-        </a>
       </div>
       <div class="card">
         <a href="/guides/getting-started-dev-services"></a>
@@ -287,7 +282,6 @@ public class GreetingResource {
           <p class="title">Your Second Quarkus Application</p>
           <div class="description">Continue your journey with Dev Services and persistence.</div>
         </div>
-        </a>
       </div>
       <div class="card">
         <a href="/guides/continuous-testing"></a>
@@ -295,7 +289,6 @@ public class GreetingResource {
           <p class="title">Continuous Testing</p>
           <div class="description">Learn how to use continuous testing in your Quarkus Application.</div>
         </div>
-        </a>
       </div>
       <div class="card">
         <a href="/guides/funqy"></a>
@@ -303,7 +296,6 @@ public class GreetingResource {
           <p class="title">Start with Serverless</p>
           <div class="description">Create a portable Java API to write serverless functions deployable to AWS Lambda, Azure Functions, Knative, and more.</div>
         </div>
-        </a>
       </div>
       <div class="card">
         <a href="/guides/ide-tooling"></a>
@@ -311,7 +303,6 @@ public class GreetingResource {
           <p class="title">Quarkus Tools in Your Favorite IDE</p>
           <div class="description">Every developer has their favorite IDE. Learn how to use Quarkus in yours.</div>
         </div>
-        </a>
       </div>
       <div class="card">
         <a href="/guides/rest-json"></a>
@@ -319,7 +310,6 @@ public class GreetingResource {
           <p class="title">Writing JSON REST services</p>
           <div class="description">JSON is now the lingua franca between microservices. See how you can get your REST services to consume and produce JSON payloads.</div>
         </div>
-        </a>
       </div>
       <div class="card">
         <a href="/guides/getting-started-reactive"></a>
@@ -327,7 +317,6 @@ public class GreetingResource {
           <p class="title">Getting Started with Reactive</p>
           <div class="description">Learn more about developing reactive applications with Quarkus.</div>
         </div>
-        </a>
       </div>
       <div class="card">
         <a href="/guides/deploying-to-kubernetes"></a>
@@ -335,7 +324,6 @@ public class GreetingResource {
           <p class="title">Deploying Quarkus Applications on Kubernetes</p>
           <div class="description">This guide covers how to deploy a native application on Kubernetes.</div>
         </div>
-        </a>
       </div>
     <div class="width-12-12 width-12-12-m">
       <h4>Want to learn more? Check out the <a href='/guides/'>guides</a> to continue your journey.</h4>
