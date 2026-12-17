@@ -2,8 +2,8 @@ name: Refresh cache
 
 on:
   schedule:
-    # Every second day of month at 03:17 UTC
-    - cron: '17 3 */2 * *'
+    # Every day at 03:17 UTC
+    - cron: '17 3 * * *'
   workflow_dispatch:
 
 permissions:
