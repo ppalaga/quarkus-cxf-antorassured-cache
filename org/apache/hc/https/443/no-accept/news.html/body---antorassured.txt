@@ -53,8 +53,7 @@
     <li><a href="charter.html">Project Charter</a></li>
     <li><a href="get-involved.html">Get Involved</a></li>
    <li class="nav-header">Components</li>
-    <li><a href="httpcomponents-client-5.6.x/index.html"><span class="icon-chevron-right"></span>HttpClient 5.6</a></li>
-    <li><a href="httpcomponents-client-5.7.x/index.html"><span class="icon-chevron-right"></span>HttpClient 5.7 BETA</a></li>
+    <li><a href="httpcomponents-client-5.7.x/index.html"><span class="icon-chevron-right"></span>HttpClient 5.7</a></li>
     <li><a href="httpcomponents-core-5.5.x/index.html"><span class="icon-chevron-right"></span>HttpCore 5.5</a></li>
     <li><a href="httpcomponents-client-4.5.x/index.html"><span class="icon-chevron-right"></span>HttpClient 4.5</a></li>
    <li class="nav-header">Legacy</li>
@@ -81,7 +80,33 @@
         </header>
         <main id="bodyColumn" class="span10">
  <section><a id="HttpComponents_Project_News"></a>
-<h1>HttpComponents Project News</h1><section><section><section><section><section><a id="a10_Dec_2026_-_HttpComponents_Core_5.5.1_GA_released"></a>
+<h1>HttpComponents Project News</h1><section><section><section><section><section><a id="a16_Dec_2026_-_HttpComponents_Client_5.7_GA_released"></a>
+<h6>16 Dec 2026 - HttpComponents Client 5.7 GA released</h6>
+<p>This is the first GA release in the 5.7 release series. The 5.7 line introduces several new modules with Server-Sent Events (SSE) client, WebSocket client and Jakarta REST client implementations that build upon the common foundation of the core and client modules. Please note the Jakarta REST client presently supports a sub-set of jakarta.ws.rs APIs only. The 5.7 line also introduces full support for QUERY method including QUERY response caching and Happy Eyeballs connectivity.</p>
+<p>Notable changes and features included in the 5.7 series:</p>
+<ul>
+
+<li>
+<p>[Experimental] Server-Sent Events (SSE) client optimized to handle push event streams.</p></li>
+<li>
+<p>[Experimental] WebSocket protocol support (client-side and server-side).</p></li>
+<li>
+<p>[Experimental] Optional execution queue that enforces a limit on the number of requests executed concurrently by the same async client instance.</p></li>
+<li>
+<p>Caffeine-based cache backend.</p></li>
+<li>
+<p>OFFLOCK pool concurrency policy for connection pools (classic and async).</p></li>
+<li>
+<p>TLS-Required mode support.</p></li>
+<li>
+<p>Jakarta REST client, supporting a subset of jakarta.ws.rs APIs.</p></li>
+<li>
+<p>QUERY method support / QUERY response caching support.</p></li>
+<li>
+<p>[Experimental] Support for Happy Eyeballs connectivity (RFC 8305).</p></li>
+</ul></section><section><a id="a14_Dec_2026_-_HttpComponents_Client_5.6.6_GA_released"></a>
+<h6>14 Dec 2026 - HttpComponents Client 5.6.6 GA released</h6>
+<p>This maintenance release fixes several defects found since the previous release and improves performance of request preprosessing by optimizing the request path prefix extraction code.</p></section><section><a id="a10_Dec_2026_-_HttpComponents_Core_5.5.1_GA_released"></a>
 <h6>10 Dec 2026 - HttpComponents Core 5.5.1 GA released</h6>
 <p>This maintenance release fixes several defects found since the previous release including a defect in the HTTP/2 rapid reset defence logic.</p></section><section><a id="a23_Nov_2026_-_HttpComponents_Core_5.5_GA_released"></a>
 <h6>23 Nov 2026 - HttpComponents Core 5.5 GA released</h6>
@@ -113,27 +138,7 @@
 <p>HTTP/2 control frame excessive use and rapid stream reset protection.</p></li>
 </ul></section><section><a id="a26_Oct_2026_-_HttpComponents_Client_5.7-beta1_released"></a>
 <h6>26 Oct 2026 - HttpComponents Client 5.7-beta1 released</h6>
-<p>This is the first BETA release in the 5.7 release series. In this release, idle connection eviction is deprecated in favor of connection expiration management and expired connection eviction. This release also introduces configuration improvements to HTTP/2 session pooling (HTTP/2 connection pool with message multiplexing) and SSE support improvements as well as HTTP header parsing optimization.</p>
-<p>Notable changes and features included in the 5.7 series:</p>
-<ul>
-
-<li>
-<p>[Experimental] Server-Sent Events (SSE) client optimized to handle push event streams.</p></li>
-<li>
-<p>[Experimental] WebSocket protocol support (client-side and server-side).</p></li>
-<li>
-<p>[Experimental] Optional execution queue that enforces a limit on the number of requests executed concurrently by the same async client instance.</p></li>
-<li>
-<p>Caffeine-based cache backend.</p></li>
-<li>
-<p>OFFLOCK pool concurrency policy for connection pools (classic and async).</p></li>
-<li>
-<p>TLS-Required mode support.</p></li>
-<li>
-<p>Jakarta REST client, supporting a subset of jakarta.ws.rs APIs.</p></li>
-<li>
-<p>QUERY method support / QUERY response caching support.</p></li>
-</ul></section><section><a id="a14_Oct_2026_-_HttpComponents_Core_5.5-beta4_released"></a>
+<p>This is the first BETA release in the 5.7 release series. In this release, idle connection eviction is deprecated in favor of connection expiration management and expired connection eviction. This release also introduces configuration improvements to HTTP/2 session pooling (HTTP/2 connection pool with message multiplexing) and SSE support improvements as well as HTTP header parsing optimization.</p></section><section><a id="a14_Oct_2026_-_HttpComponents_Core_5.5-beta4_released"></a>
 <h6>14 Oct 2026 - HttpComponents Core 5.5-beta4 released</h6>
 <p>This BETA release features multiple HTTP/2 protocol conformance improvements and perfroance optimizations, introduces support for Digest Fields (RFC 9530), and improves async IOsession pool functionality.</p></section><section><a id="a12_Oct_2026_-_HttpComponents_Client_5.6.5_GA_released"></a>
 <h6>12 Oct 2026 - HttpComponents Client 5.6.5 GA released</h6>
