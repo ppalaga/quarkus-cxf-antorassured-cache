@@ -254,7 +254,7 @@
 <p>We highly recommend to have a look at the <a href="https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.31">migration guide</a> as this version comes with some important changes.</p>
 </div>
 <div class="sect1">
-<h2 id="_update">Update</h2>
+<h2 id="_update"><a class="anchor" href="#_update"></a>Update</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>To update to Quarkus 3.31, we recommend updating to the latest version of the Quarkus CLI and run:</p>
@@ -273,10 +273,10 @@
 </div>
 </div>
 <div class="sect1">
-<h2 id="_whats_new">What&#8217;s new?</h2>
+<h2 id="_whats_new"><a class="anchor" href="#_whats_new"></a>What&#8217;s new?</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_full_support_for_java_25">Full support for Java 25</h3>
+<h3 id="_full_support_for_java_25"><a class="anchor" href="#_full_support_for_java_25"></a>Full support for Java 25</h3>
 <div class="paragraph">
 <p>Quarkus 3.31 adds full support for Java 25, including Java 25 runtime images and native image builds with Mandrel.</p>
 </div>
@@ -289,7 +289,7 @@ If you encounter any issues, including warnings that shouldn&#8217;t be there, p
 </div>
 </div>
 <div class="sect2">
-<h3 id="_new_quarkus_maven_packaging_and_lifecycle">New quarkus Maven packaging and lifecycle</h3>
+<h3 id="_new_quarkus_maven_packaging_and_lifecycle"><a class="anchor" href="#_new_quarkus_maven_packaging_and_lifecycle"></a>New quarkus Maven packaging and lifecycle</h3>
 <div class="paragraph">
 <p>A few months ago, we started working on making our builds faster (see this <a href="https://quarkus.io/blog/building-large-applications/">blog post</a> for all the gory details).
 With Quarkus 3.31, we are introducing a new Maven packaging type called <code>quarkus</code>, designed to provide a more integrated and significantly more efficient build lifecycle.</p>
@@ -302,7 +302,7 @@ With Quarkus 3.31, we are introducing a new Maven packaging type called <code>qu
 </div>
 </div>
 <div class="sect2">
-<h3 id="_larger_applications">Larger applications</h3>
+<h3 id="_larger_applications"><a class="anchor" href="#_larger_applications"></a>Larger applications</h3>
 <div class="paragraph">
 <p>This "faster builds" effort is particularly beneficial for larger applications and we alleviated one of the latest bottleneck for creating VERY large applications:
 the number of CDI beans in the application could hit some class file limits during the build.</p>
@@ -312,7 +312,7 @@ the number of CDI beans in the application could hit some class file limits duri
 </div>
 </div>
 <div class="sect2">
-<h3 id="_panache_next">Panache Next</h3>
+<h3 id="_panache_next"><a class="anchor" href="#_panache_next"></a>Panache Next</h3>
 <div class="paragraph">
 <p>If you use Hibernate ORM with Quarkus, you are probably already familiar with Hibernate ORM with Panache.</p>
 </div>
@@ -330,7 +330,7 @@ Finally, it integrates seamlessly with Jakarta Data.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_hibernate">Hibernate</h3>
+<h3 id="_hibernate"><a class="anchor" href="#_hibernate"></a>Hibernate</h3>
 <div class="paragraph">
 <p>Quarkus 3.31 upgrades Hibernate ORM to 7.2, Hibernate Reactive to 3.2, Hibernate Search to 8.2, and the Elasticsearch/OpenSearch clients and servers to 9.2/3.3 respectively.</p>
 </div>
@@ -339,7 +339,7 @@ Finally, it integrates seamlessly with Jakarta Data.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_junit_6_and_testcontainers_2">JUnit 6 and Testcontainers 2</h3>
+<h3 id="_junit_6_and_testcontainers_2"><a class="anchor" href="#_junit_6_and_testcontainers_2"></a>JUnit 6 and Testcontainers 2</h3>
 <div class="paragraph">
 <p>We upgraded to JUnit 6 (the update is relatively straightforward) and Testcontainers 2 (which comes with a lot more breaking changes).</p>
 </div>
@@ -349,7 +349,7 @@ Use <code>quarkus update</code> to get them updated automatically.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_security">Security</h3>
+<h3 id="_security"><a class="anchor" href="#_security"></a>Security</h3>
 <div class="paragraph">
 <p>What would be a Quarkus release without security improvements?</p>
 </div>
@@ -383,19 +383,19 @@ Use <code>quarkus update</code> to get them updated automatically.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_maven_3_9_required">Maven 3.9 required</h3>
+<h3 id="_maven_3_9_required"><a class="anchor" href="#_maven_3_9_required"></a>Maven 3.9 required</h3>
 <div class="paragraph">
 <p>Maven 3.9 is now required to build Quarkus applications.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_headless_awt_on_windows_for_native_images">Headless AWT on Windows for native images</h3>
+<h3 id="_headless_awt_on_windows_for_native_images"><a class="anchor" href="#_headless_awt_on_windows_for_native_images"></a>Headless AWT on Windows for native images</h3>
 <div class="paragraph">
 <p>We added support for headless AWT on Windows for native images to our AWT extension.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_i18n_for_dev_ui">I18N for Dev UI</h3>
+<h3 id="_i18n_for_dev_ui"><a class="anchor" href="#_i18n_for_dev_ui"></a>I18N for Dev UI</h3>
 <div class="paragraph">
 <p>The Dev UI is now internationalized.</p>
 </div>
@@ -406,7 +406,7 @@ Use <code>quarkus update</code> to get them updated automatically.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_full_changelog">Full changelog</h2>
+<h2 id="_full_changelog"><a class="anchor" href="#_full_changelog"></a>Full changelog</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>You can get the full changelog of <a href="https://github.com/quarkusio/quarkus/releases/tag/3.31.0.CR1">3.31.0.CR1</a>, <a href="https://github.com/quarkusio/quarkus/releases/tag/3.31.0">3.31.0</a>, and <a href="https://github.com/quarkusio/quarkus/releases/tag/3.31.1">3.31.1</a> on GitHub.</p>
@@ -414,7 +414,7 @@ Use <code>quarkus update</code> to get them updated automatically.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_contributors">Contributors</h2>
+<h2 id="_contributors"><a class="anchor" href="#_contributors"></a>Contributors</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The Quarkus community is growing and has now <a href="https://github.com/quarkusio/quarkus/graphs/contributors">1153 contributors</a>.
@@ -426,7 +426,7 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_come_join_us">Come Join Us</h2>
+<h2 id="_come_join_us"><a class="anchor" href="#_come_join_us"></a>Come Join Us</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>We value your feedback a lot so please report bugs, ask for improvements&#8230;&#8203; Let&#8217;s build something great together!</p>
@@ -465,7 +465,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-31-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#1b24686e79717e786f264a6e7a69706e683e292b2835282a3e292b363e292b5d6e77773e292b517a6d7a3e292b292e3e292b686e6b6b74696f3e29583e292b4a6e7a69706e683e292b567a6d7e753e292b6b7a78707a7c72757c3e29583e292b4b7a757a78737e3e292b557e636f3e29583e292b7a757f3e292b7674697e3e292a3d7a766b2079747f62264a6e7a69706e683e292b2835282a3e292b363e292b5d6e77773e292b517a6d7a3e292b292e3e292b686e6b6b74696f3e29583e292b4a6e7a69706e683e292b567a6d7e753e292b6b7a78707a7c72757c3e29583e292b4b7a757a78737e3e292b557e636f3e29583e292b7a757f3e292b7674697e3e292a3e292b736f6f6b682134346a6e7a69706e68357274347977747c346a6e7a69706e68362836282a36697e777e7a687e7f34" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#b48bc7c1d6ded1d7c089e5c1d5c6dfc1c7918684879a878591868499918684f2c1d8d8918684fed5c2d59186848681918684c7c1c4c4dbc6c09186f7918684e5c1d5c6dfc1c7918684f9d5c2d1da918684c4d5d7dfd5d3dddad39186f7918684e4d5dad5d7dcd1918684fad1ccc09186f7918684d5dad0918684d9dbc6d191868592d5d9c48fd6dbd0cd89e5c1d5c6dfc1c7918684879a878591868499918684f2c1d8d8918684fed5c2d59186848681918684c7c1c4c4dbc6c09186f7918684e5c1d5c6dfc1c7918684f9d5c2d1da918684c4d5d7dfd5d3dddad39186f7918684e4d5dad5d7dcd1918684fad1ccc09186f7918684d5dad0918684d9dbc6d1918685918684dcc0c0c4c78e9b9bc5c1d5c6dfc1c79adddb9bd6d8dbd39bc5c1d5c6dfc1c7998799878599c6d1d8d1d5c7d1d09b" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

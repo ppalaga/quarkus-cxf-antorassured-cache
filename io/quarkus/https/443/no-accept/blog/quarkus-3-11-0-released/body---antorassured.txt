@@ -221,7 +221,7 @@ here comes Quarkus 3.11!</p>
 </ul>
 </div>
 <div class="sect1">
-<h2 id="_update">Update</h2>
+<h2 id="_update"><a class="anchor" href="#_update"></a>Update</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>To update to Quarkus 3.11, we recommend updating to the latest version of the Quarkus CLI and run:</p>
@@ -245,10 +245,10 @@ Once you upgraded to 3.0, also have a look at the <a href="https://github.com/qu
 </div>
 </div>
 <div class="sect1">
-<h2 id="_whats_new">What&#8217;s new?</h2>
+<h2 id="_whats_new"><a class="anchor" href="#_whats_new"></a>What&#8217;s new?</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_dev_extensions_for_observability">Dev extensions for observability</h3>
+<h3 id="_dev_extensions_for_observability"><a class="anchor" href="#_dev_extensions_for_observability"></a>Dev extensions for observability</h3>
 <div class="paragraph">
 <p>A lot of efforts have been put into simplifying the setup of dev resources for observability.</p>
 </div>
@@ -295,7 +295,7 @@ Once you upgraded to 3.0, also have a look at the <a href="https://github.com/qu
 </div>
 </div>
 <div class="sect2">
-<h3 id="_infinispan_cache_extension">Infinispan Cache extension</h3>
+<h3 id="_infinispan_cache_extension"><a class="anchor" href="#_infinispan_cache_extension"></a>Infinispan Cache extension</h3>
 <div class="paragraph">
 <p>Quarkus has had a cache extension for a long time.
 This cache extension is backed by Caffeine by default.</p>
@@ -311,7 +311,7 @@ This cache extension is backed by Caffeine by default.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_websockets_next">WebSockets.next</h3>
+<h3 id="_websockets_next"><a class="anchor" href="#_websockets_next"></a>WebSockets.next</h3>
 <div class="paragraph">
 <p>WebSockets.next is our&#8230;&#8203; next (tadam!)-gen WebSockets extension (both client and server).</p>
 </div>
@@ -333,14 +333,14 @@ This cache extension is backed by Caffeine by default.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_quarkusrun_and_dev_services">quarkus:run and Dev Services</h3>
+<h3 id="_quarkusrun_and_dev_services"><a class="anchor" href="#_quarkusrun_and_dev_services"></a>quarkus:run and Dev Services</h3>
 <div class="paragraph">
 <p><code>./mvnw quarkus:run</code> is a convenient way to start your Quarkus application.
 It is now able to start Dev Services so that your favorite service can be started automatically as a container.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_security">Security</h3>
+<h3 id="_security"><a class="anchor" href="#_security"></a>Security</h3>
 <div class="paragraph">
 <p>As for each release, this release comes with several new security features including:</p>
 </div>
@@ -356,7 +356,7 @@ It is now able to start Dev Services so that your favorite service can be starte
 </div>
 </div>
 <div class="sect2">
-<h3 id="_quarkus_cxf">Quarkus CXF</h3>
+<h3 id="_quarkus_cxf"><a class="anchor" href="#_quarkus_cxf"></a>Quarkus CXF</h3>
 <div class="paragraph">
 <p>Quarkus CXF 3.11.0 was released and is now available in <a href="https://code.quarkus.io/?extension-search=origin:platform%20quarkus-cxf">Quarkus Platform 3.11</a>.
 Check <a href="https://docs.quarkiverse.io/quarkus-cxf/dev/release-notes/3.11.0.html">Quarkus CXF 3.11.0 release notes</a> for more information about what is new in this release.</p>
@@ -365,7 +365,7 @@ Check <a href="https://docs.quarkiverse.io/quarkus-cxf/dev/release-notes/3.11.0.
 </div>
 </div>
 <div class="sect1">
-<h2 id="_full_changelog">Full changelog</h2>
+<h2 id="_full_changelog"><a class="anchor" href="#_full_changelog"></a>Full changelog</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>You can get the full changelog of <a href="https://github.com/quarkusio/quarkus/releases/tag/3.11.0.CR1">3.11.0.CR1</a> and <a href="https://github.com/quarkusio/quarkus/releases/tag/3.11.0">3.11.0</a> on GitHub.</p>
@@ -373,7 +373,7 @@ Check <a href="https://docs.quarkiverse.io/quarkus-cxf/dev/release-notes/3.11.0.
 </div>
 </div>
 <div class="sect1">
-<h2 id="_contributors">Contributors</h2>
+<h2 id="_contributors"><a class="anchor" href="#_contributors"></a>Contributors</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The Quarkus community is growing and has now <a href="https://github.com/quarkusio/quarkus/graphs/contributors">946 contributors</a>.
@@ -385,7 +385,7 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_come_join_us">Come Join Us</h2>
+<h2 id="_come_join_us"><a class="anchor" href="#_come_join_us"></a>Come Join Us</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>We value your feedback a lot so please report bugs, ask for improvements&#8230;&#8203; Let&#8217;s build something great together!</p>
@@ -424,7 +424,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-11-0-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#c7f8b4b2a5ada2a4b3fa96b2a6b5acb2b4e2f5f7f4e9f6f6e2f5f7eae2f5f783a2b1e2f5f794a2b5b1aea4a2b4e2f5f7a1a8b5e2f5f788a5b4a2b5b1a6a5aeabaeb3bee2f584e2f5f7b7b5a8a0b5a2b4b4e2f5f7a8a9e2f5f790a2a594a8a4aca2b3b4e9a9a2bfb3e2f584e2f5f78ea9a1aea9aeb4b7a6a9e2f5f784a6a4afa2e2f5f7a2bfb3a2a9b4aea8a9e2f5f7a6a9a3e2f5f7aaa8b5a2e1a6aab7fca5a8a3befa96b2a6b5acb2b4e2f5f7f4e9f6f6e2f5f7eae2f5f783a2b1e2f5f794a2b5b1aea4a2b4e2f5f7a1a8b5e2f5f788a5b4a2b5b1a6a5aeabaeb3bee2f584e2f5f7b7b5a8a0b5a2b4b4e2f5f7a8a9e2f5f790a2a594a8a4aca2b3b4e9a9a2bfb3e2f584e2f5f78ea9a1aea9aeb4b7a6a9e2f5f784a6a4afa2e2f5f7a2bfb3a2a9b4aea8a9e2f5f7a6a9a3e2f5f7aaa8b5a2e2f5f7afb3b3b7b4fde8e8b6b2a6b5acb2b4e9aea8e8a5aba8a0e8b6b2a6b5acb2b4eaf4eaf6f6eaf7eab5a2aba2a6b4a2a3e8" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#c4fbb7b1a6aea1a7b0f995b1a5b6afb1b7e1f6f4f7eaf5f5e1f6f4e9e1f6f480a1b2e1f6f497a1b6b2ada7a1b7e1f6f4a2abb6e1f6f48ba6b7a1b6b2a5a6ada8adb0bde1f687e1f6f4b4b6aba3b6a1b7b7e1f6f4abaae1f6f493a1a697aba7afa1b0b7eaaaa1bcb0e1f687e1f6f48daaa2adaaadb7b4a5aae1f6f487a5a7aca1e1f6f4a1bcb0a1aab7adabaae1f6f4a5aaa0e1f6f4a9abb6a1e2a5a9b4ffa6aba0bdf995b1a5b6afb1b7e1f6f4f7eaf5f5e1f6f4e9e1f6f480a1b2e1f6f497a1b6b2ada7a1b7e1f6f4a2abb6e1f6f48ba6b7a1b6b2a5a6ada8adb0bde1f687e1f6f4b4b6aba3b6a1b7b7e1f6f4abaae1f6f493a1a697aba7afa1b0b7eaaaa1bcb0e1f687e1f6f48daaa2adaaadb7b4a5aae1f6f487a5a7aca1e1f6f4a1bcb0a1aab7adabaae1f6f4a5aaa0e1f6f4a9abb6a1e1f6f4acb0b0b4b7feebebb5b1a5b6afb1b7eaadabeba6a8aba3ebb5b1a5b6afb1b7e9f7e9f5f5e9f4e9b6a1a8a1a5b7a1a0eb" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

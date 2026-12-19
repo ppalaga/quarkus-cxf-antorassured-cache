@@ -227,7 +227,7 @@
 </ul>
 </div>
 <div class="sect1">
-<h2 id="_update">Update</h2>
+<h2 id="_update"><a class="anchor" href="#_update"></a>Update</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>To update to Quarkus 3.22, we recommend updating to the latest version of the Quarkus CLI and run:</p>
@@ -246,10 +246,10 @@
 </div>
 </div>
 <div class="sect1">
-<h2 id="_whats_new">What&#8217;s new?</h2>
+<h2 id="_whats_new"><a class="anchor" href="#_whats_new"></a>What&#8217;s new?</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_compose_dev_services">Compose Dev Services</h3>
+<h3 id="_compose_dev_services"><a class="anchor" href="#_compose_dev_services"></a>Compose Dev Services</h3>
 <div class="paragraph">
 <p>Dev Services is one of the key developer joy feature of Quarkus.
 It has been around for quite some time and is very handy to get simple containers started in dev and test modes.</p>
@@ -263,7 +263,7 @@ by leveraging the Compose approach offered by Docker and Podman.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_improved_testing_class_loader_infrastructure">Improved testing class loader infrastructure</h3>
+<h3 id="_improved_testing_class_loader_infrastructure"><a class="anchor" href="#_improved_testing_class_loader_infrastructure"></a>Improved testing class loader infrastructure</h3>
 <div class="paragraph">
 <p>This one has been in the works for quite some time and we are pleased to announce a new testing class loader infrastructure.
 It fixes a lot of issues but might also introduce some issues - even if we tried hard to squash all of them.</p>
@@ -276,7 +276,7 @@ It fixes a lot of issues but might also introduce some issues - even if we tried
 </div>
 </div>
 <div class="sect2">
-<h3 id="_hibernate_orm_and_hibernate_reactive">Hibernate ORM and Hibernate Reactive</h3>
+<h3 id="_hibernate_orm_and_hibernate_reactive"><a class="anchor" href="#_hibernate_orm_and_hibernate_reactive"></a>Hibernate ORM and Hibernate Reactive</h3>
 <div class="paragraph">
 <p>We used to not be able to mix Hibernate ORM and Hibernate Reactive in the same application.
 This limitation has now been lifted and you can leverage the strengths of both extensions in the same app.</p>
@@ -291,7 +291,7 @@ allowing you to very easily test your HQL queries and iterate on them.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_jakarta_data">Jakarta Data</h3>
+<h3 id="_jakarta_data"><a class="anchor" href="#_jakarta_data"></a>Jakarta Data</h3>
 <div class="paragraph">
 <p>Jakarta Data has been supported by Quarkus since its inception but it wasn&#8217;t properly documented.
 It has now a <a href="https://quarkus.io/guides/hibernate-orm#jakarta-data">dedicated section</a> in the Hibernate ORM guide.</p>
@@ -301,7 +301,7 @@ It has now a <a href="https://quarkus.io/guides/hibernate-orm#jakarta-data">dedi
 </div>
 </div>
 <div class="sect2">
-<h3 id="_oidc">OIDC</h3>
+<h3 id="_oidc"><a class="anchor" href="#_oidc"></a>OIDC</h3>
 <div class="paragraph">
 <p>Starting with 3.22, on OIDC logout, you have the ability to set <code>Clear-Site-Data</code> header by using the <code>quarkus.oidc.logout.clear-site-data</code> configuration property.</p>
 </div>
@@ -310,7 +310,7 @@ It has now a <a href="https://quarkus.io/guides/hibernate-orm#jakarta-data">dedi
 </div>
 </div>
 <div class="sect2">
-<h3 id="_grpc">gRPC</h3>
+<h3 id="_grpc"><a class="anchor" href="#_grpc"></a>gRPC</h3>
 <div class="paragraph">
 <p>It is now possible to customize the gRPC server building by implementing the <code>ServerBuilderCustomizer</code> interface.</p>
 </div>
@@ -319,7 +319,7 @@ It has now a <a href="https://quarkus.io/guides/hibernate-orm#jakarta-data">dedi
 </div>
 </div>
 <div class="sect2">
-<h3 id="_stork">Stork</h3>
+<h3 id="_stork"><a class="anchor" href="#_stork"></a>Stork</h3>
 <div class="paragraph">
 <p>To avoid having to initialize Stork even if not needed, Stork is no longer a hard dependency of the REST Client.</p>
 </div>
@@ -328,22 +328,22 @@ It has now a <a href="https://quarkus.io/guides/hibernate-orm#jakarta-data">dedi
 </div>
 </div>
 <div class="sect2">
-<h3 id="_platform_component_upgrades">Platform component upgrades</h3>
+<h3 id="_platform_component_upgrades"><a class="anchor" href="#_platform_component_upgrades"></a>Platform component upgrades</h3>
 <div class="sect3">
-<h4 id="_quarkus_cxf">Quarkus CXF</h4>
+<h4 id="_quarkus_cxf"><a class="anchor" href="#_quarkus_cxf"></a>Quarkus CXF</h4>
 <div class="paragraph">
 <p>Quarkus CXF 3.22 was released and is now available in <a href="https://code.quarkus.io/?extension-search=origin:platform%20quarkus-cxf">Quarkus Platform 3.22</a>.
 Check the <a href="https://docs.quarkiverse.io/quarkus-cxf/dev/release-notes/3.22.0.html">Quarkus CXF 3.22.0</a> release notes for more information about what is new in this release.</p>
 </div>
 </div>
 <div class="sect3">
-<h4 id="_camel_quarkus">Camel Quarkus</h4>
+<h4 id="_camel_quarkus"><a class="anchor" href="#_camel_quarkus"></a>Camel Quarkus</h4>
 <div class="paragraph">
 <p>Camel Quarkus has been upgraded to 3.22.0.</p>
 </div>
 </div>
 <div class="sect3">
-<h4 id="_amazon_services">Amazon Services</h4>
+<h4 id="_amazon_services"><a class="anchor" href="#_amazon_services"></a>Amazon Services</h4>
 <div class="paragraph">
 <p>The Amazon Services extensions have been upgraded to version 3.5.0.</p>
 </div>
@@ -352,7 +352,7 @@ Check the <a href="https://docs.quarkiverse.io/quarkus-cxf/dev/release-notes/3.2
 </div>
 </div>
 <div class="sect1">
-<h2 id="_full_changelog">Full changelog</h2>
+<h2 id="_full_changelog"><a class="anchor" href="#_full_changelog"></a>Full changelog</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>You can get the full changelog of <a href="https://github.com/quarkusio/quarkus/releases/tag/3.22.0.CR1">3.22.0.CR1</a>, <a href="https://github.com/quarkusio/quarkus/releases/tag/3.22.0">3.22.0</a>, and <a href="https://github.com/quarkusio/quarkus/releases/tag/3.22.1">3.22.1</a> on GitHub.</p>
@@ -360,7 +360,7 @@ Check the <a href="https://docs.quarkiverse.io/quarkus-cxf/dev/release-notes/3.2
 </div>
 </div>
 <div class="sect1">
-<h2 id="_contributors">Contributors</h2>
+<h2 id="_contributors"><a class="anchor" href="#_contributors"></a>Contributors</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The Quarkus community is growing and has now <a href="https://github.com/quarkusio/quarkus/graphs/contributors">1075 contributors</a>.
@@ -372,7 +372,7 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_come_join_us">Come Join Us</h2>
+<h2 id="_come_join_us"><a class="anchor" href="#_come_join_us"></a>Come Join Us</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>We value your feedback a lot so please report bugs, ask for improvements&#8230;&#8203; Let&#8217;s build something great together!</p>
@@ -411,7 +411,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-22-1-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#4e713d3b2c242b2d3a731f3b2f3c253b3d6b7c7e7d607c7c6b7c7e636b7c7e0d21233e213d2b6b7c7e0a2b386b7c7e1d2b3c38272d2b3d6b7c0d6b7c7e27233e3c21382b2a6b7c7e3a2b3d3a6b7c7e2d222f3d3d6b7c7e22212f2a2720296b7c7e2720283c2f3d3a3c3b2d3a3b3c2b606060682f233e752c212a37731f3b2f3c253b3d6b7c7e7d607c7c6b7c7e636b7c7e0d21233e213d2b6b7c7e0a2b386b7c7e1d2b3c38272d2b3d6b7c0d6b7c7e27233e3c21382b2a6b7c7e3a2b3d3a6b7c7e2d222f3d3d6b7c7e22212f2a2720296b7c7e2720283c2f3d3a3c3b2d3a3b3c2b6060606b7c7e263a3a3e3d7461613f3b2f3c253b3d602721612c222129613f3b2f3c253b3d637d637c7c637f633c2b222b2f3d2b2a61" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#4c733f392e26292f38711d392d3e27393f697e7c7f627e7e697e7c61697e7c0f23213c233f29697e7c08293a697e7c1f293e3a252f293f697e0f697e7c25213c3e233a2928697e7c38293f38697e7c2f202d3f3f697e7c20232d2825222b697e7c25222a3e2d3f383e392f38393e296262626a2d213c772e232835711d392d3e27393f697e7c7f627e7e697e7c61697e7c0f23213c233f29697e7c08293a697e7c1f293e3a252f293f697e0f697e7c25213c3e233a2928697e7c38293f38697e7c2f202d3f3f697e7c20232d2825222b697e7c25222a3e2d3f383e392f38393e29626262697e7c2438383c3f7663633d392d3e27393f622523632e20232b633d392d3e27393f617f617e7e617d613e2920292d3f292863" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

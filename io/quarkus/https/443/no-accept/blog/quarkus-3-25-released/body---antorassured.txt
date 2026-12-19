@@ -210,7 +210,7 @@
 The feature freeze for the next LTS is on August 12th.</p>
 </div>
 <div class="sect1">
-<h2 id="_update">Update</h2>
+<h2 id="_update"><a class="anchor" href="#_update"></a>Update</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>To update to Quarkus 3.25, we recommend updating to the latest version of the Quarkus CLI and run:</p>
@@ -229,10 +229,10 @@ The feature freeze for the next LTS is on August 12th.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_whats_new">What&#8217;s new?</h2>
+<h2 id="_whats_new"><a class="anchor" href="#_whats_new"></a>What&#8217;s new?</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_virtual_threads_support_for_smallrye_graphql">Virtual threads support for SmallRye GraphQL</h3>
+<h3 id="_virtual_threads_support_for_smallrye_graphql"><a class="anchor" href="#_virtual_threads_support_for_smallrye_graphql"></a>Virtual threads support for SmallRye GraphQL</h3>
 <div class="paragraph">
 <p>We have had a Quarkus virtual threads story for a long time:
 Quarkus 3.6 introduced virtual threads support for Quarkus REST.</p>
@@ -245,9 +245,9 @@ Quarkus 3.6 introduced virtual threads support for Quarkus REST.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_security">Security</h3>
+<h3 id="_security"><a class="anchor" href="#_security"></a>Security</h3>
 <div class="sect3">
-<h4 id="_fluent_api_to_set_up_path_specific_authorization">Fluent API to set up path-specific authorization</h4>
+<h4 id="_fluent_api_to_set_up_path_specific_authorization"><a class="anchor" href="#_fluent_api_to_set_up_path_specific_authorization"></a>Fluent API to set up path-specific authorization</h4>
 <div class="paragraph">
 <p>To defined path-specific authorization, you previously had to use configuration properties such as:</p>
 </div>
@@ -283,7 +283,7 @@ For instance:</p>
 </div>
 </div>
 <div class="sect3">
-<h4 id="_periodic_asynchronous_tokens_refresh">Periodic asynchronous tokens refresh</h4>
+<h4 id="_periodic_asynchronous_tokens_refresh"><a class="anchor" href="#_periodic_asynchronous_tokens_refresh"></a>Periodic asynchronous tokens refresh</h4>
 <div class="paragraph">
 <p>The OIDC Client currently refreshes the token during the current request execution,
 which might be impractical for high performance applications.</p>
@@ -293,7 +293,7 @@ which might be impractical for high performance applications.</p>
 </div>
 </div>
 <div class="sect3">
-<h4 id="_support_for_oauth2_protected_resource_metadata">Support for OAuth2 Protected Resource Metadata</h4>
+<h4 id="_support_for_oauth2_protected_resource_metadata"><a class="anchor" href="#_support_for_oauth2_protected_resource_metadata"></a>Support for OAuth2 Protected Resource Metadata</h4>
 <div class="paragraph">
 <p>Quarkus 3.25 adds initial support for <a href="https://datatracker.ietf.org/doc/rfc9728/">RFC 9728&#8217;s OAuth 2.0 Protected Resource Metadata</a>.</p>
 </div>
@@ -302,7 +302,7 @@ which might be impractical for high performance applications.</p>
 </div>
 </div>
 <div class="sect3">
-<h4 id="_legacy_config_classes">Legacy config classes</h4>
+<h4 id="_legacy_config_classes"><a class="anchor" href="#_legacy_config_classes"></a>Legacy config classes</h4>
 <div class="paragraph">
 <p>We have started sunsetting the legacy config classes support and, with 3.25, you can&#8217;t build an extension using legacy config classes anymore.</p>
 </div>
@@ -312,9 +312,9 @@ which might be impractical for high performance applications.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_platform_component_upgrades">Platform component upgrades</h3>
+<h3 id="_platform_component_upgrades"><a class="anchor" href="#_platform_component_upgrades"></a>Platform component upgrades</h3>
 <div class="sect3">
-<h4 id="_quarkus_langchain4j">Quarkus LangChain4j</h4>
+<h4 id="_quarkus_langchain4j"><a class="anchor" href="#_quarkus_langchain4j"></a>Quarkus LangChain4j</h4>
 <div class="paragraph">
 <p>Quarkus LangChain4j is now part of the Quarkus Platform.</p>
 </div>
@@ -323,7 +323,7 @@ which might be impractical for high performance applications.</p>
 </div>
 </div>
 <div class="sect3">
-<h4 id="_camel_quarkus">Camel Quarkus</h4>
+<h4 id="_camel_quarkus"><a class="anchor" href="#_camel_quarkus"></a>Camel Quarkus</h4>
 <div class="paragraph">
 <p>Camel Quarkus has been upgraded to 3.25.0.</p>
 </div>
@@ -332,7 +332,7 @@ which might be impractical for high performance applications.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_full_changelog">Full changelog</h2>
+<h2 id="_full_changelog"><a class="anchor" href="#_full_changelog"></a>Full changelog</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>You can get the full changelog of <a href="https://github.com/quarkusio/quarkus/releases/tag/3.25.0.CR1">3.25.0.CR1</a> and <a href="https://github.com/quarkusio/quarkus/releases/tag/3.25.0">3.25.0</a> on GitHub.</p>
@@ -340,7 +340,7 @@ which might be impractical for high performance applications.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_contributors">Contributors</h2>
+<h2 id="_contributors"><a class="anchor" href="#_contributors"></a>Contributors</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The Quarkus community is growing and has now <a href="https://github.com/quarkusio/quarkus/graphs/contributors">1103 contributors</a>.
@@ -352,7 +352,7 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_come_join_us">Come Join Us</h2>
+<h2 id="_come_join_us"><a class="anchor" href="#_come_join_us"></a>Come Join Us</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>We value your feedback a lot so please report bugs, ask for improvements&#8230;&#8203; Let&#8217;s build something great together!</p>
@@ -391,7 +391,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-25-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#fac5898f98909f998ec7ab8f9b88918f89dfc8cac9d4c8cfdfc8cad7dfc8caac93888e8f9b96dfc8ca8e92889f9b9e89dfc8ca9c9588dfc8cabd889b8a92abb6dfc8b9dfc8cab793998895979f8e9f88dfc8ca8f8a9e9b8e9fdfc8ca9b949edfc8ca8c9b8893958f89dfc8ca949f8ddfc8ca899f998f88938e83d7889f969b8e9f9edfc8ca9c9f9b8e8f889f89dc9b978ac198959e83c7ab8f9b88918f89dfc8cac9d4c8cfdfc8cad7dfc8caac93888e8f9b96dfc8ca8e92889f9b9e89dfc8ca9c9588dfc8cabd889b8a92abb6dfc8b9dfc8cab793998895979f8e9f88dfc8ca8f8a9e9b8e9fdfc8ca9b949edfc8ca8c9b8893958f89dfc8ca949f8ddfc8ca899f998f88938e83d7889f969b8e9f9edfc8ca9c9f9b8e8f889f89dfc8ca928e8e8a89c0d5d58b8f9b88918f89d49395d59896959dd58b8f9b88918f89d7c9d7c8cfd7889f969f9b899f9ed5" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#e2dd91978088878196dfb3978390899791c7d0d2d1ccd0d7c7d0d2cfc7d0d2b48b909697838ec7d0d2968a9087838691c7d0d2848d90c7d0d2a59083928ab3aec7d0a1c7d0d2af8b81908d8f87968790c7d0d2979286839687c7d0d2838c86c7d0d29483908b8d9791c7d0d28c8795c7d0d291878197908b969bcf90878e83968786c7d0d28487839697908791c4838f92d9808d869bdfb3978390899791c7d0d2d1ccd0d7c7d0d2cfc7d0d2b48b909697838ec7d0d2968a9087838691c7d0d2848d90c7d0d2a59083928ab3aec7d0a1c7d0d2af8b81908d8f87968790c7d0d2979286839687c7d0d2838c86c7d0d29483908b8d9791c7d0d28c8795c7d0d291878197908b969bcf90878e83968786c7d0d28487839697908791c7d0d28a96969291d8cdcd93978390899791cc8b8dcd808e8d85cd93978390899791cfd1cfd0d7cf90878e8783918786cd" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

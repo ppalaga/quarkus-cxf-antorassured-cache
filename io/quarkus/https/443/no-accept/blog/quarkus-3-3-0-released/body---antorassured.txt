@@ -237,7 +237,7 @@ These days are long gone so it is time for us to drop the suffix and simplify ou
 </ul>
 </div>
 <div class="sect1">
-<h2 id="_update">Update</h2>
+<h2 id="_update"><a class="anchor" href="#_update"></a>Update</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>To update to Quarkus 3.3, we recommend updating to the latest version of the Quarkus CLI and run:</p>
@@ -258,10 +258,10 @@ Once you upgraded to 3.0, also have a look at the <a href="https://github.com/qu
 </div>
 </div>
 <div class="sect1">
-<h2 id="_whats_new">What&#8217;s new?</h2>
+<h2 id="_whats_new"><a class="anchor" href="#_whats_new"></a>What&#8217;s new?</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_opentelemetry">OpenTelemetry</h3>
+<h3 id="_opentelemetry"><a class="anchor" href="#_opentelemetry"></a>OpenTelemetry</h3>
 <div class="paragraph">
 <p>This version brings extensive improvements to the OpenTelemetry extension:</p>
 </div>
@@ -304,7 +304,7 @@ Once you upgraded to 3.0, also have a look at the <a href="https://github.com/qu
 </div>
 </div>
 <div class="sect2">
-<h3 id="_reactive_messaging">Reactive Messaging</h3>
+<h3 id="_reactive_messaging"><a class="anchor" href="#_reactive_messaging"></a>Reactive Messaging</h3>
 <div class="paragraph">
 <p>A Pulsar extension for Reactive Messaging has been added to Quarkus.
 And it comes with <a href="https://quarkus.io/guides/pulsar-dev-services">Dev Services</a>!</p>
@@ -314,7 +314,7 @@ And it comes with <a href="https://quarkus.io/guides/pulsar-dev-services">Dev Se
 </div>
 </div>
 <div class="sect2">
-<h3 id="_security">Security</h3>
+<h3 id="_security"><a class="anchor" href="#_security"></a>Security</h3>
 <div class="ulist">
 <ul>
 <li>
@@ -336,7 +336,7 @@ And it comes with <a href="https://quarkus.io/guides/pulsar-dev-services">Dev Se
 </div>
 </div>
 <div class="sect2">
-<h3 id="_elasticsearch">Elasticsearch</h3>
+<h3 id="_elasticsearch"><a class="anchor" href="#_elasticsearch"></a>Elasticsearch</h3>
 <div class="paragraph">
 <p>The deprecated <code>quarkus-elasticsearch-high-level-rest-client</code> extension has been dropped.</p>
 </div>
@@ -349,13 +349,13 @@ It is not a drop in replacement so the migration will require some work.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_rest_client_reactive">REST Client Reactive</h3>
+<h3 id="_rest_client_reactive"><a class="anchor" href="#_rest_client_reactive"></a>REST Client Reactive</h3>
 <div class="paragraph">
 <p>You can now customize the <code>ObjectMapper</code> when using REST Client Reactive Jackson.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_micrometer">Micrometer</h3>
+<h3 id="_micrometer"><a class="anchor" href="#_micrometer"></a>Micrometer</h3>
 <div class="paragraph">
 <p>It is now possible to customize the <code>MeterRegistry</code> as <a href="https://quarkus.io/guides/telemetry-micrometer#use-meterregistrycustomizer-for-arbitrary-customizations-to-meter-registries">described in our documentation</a>.</p>
 </div>
@@ -364,7 +364,7 @@ It is not a drop in replacement so the migration will require some work.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_graalvm">GraalVM</h3>
+<h3 id="_graalvm"><a class="anchor" href="#_graalvm"></a>GraalVM</h3>
 <div class="paragraph">
 <p>We are now relying consistently on the <code>org.graalvm.sdk:graal-sdk</code> artifact (we previously used the non-API <code>svm</code> artifact).</p>
 </div>
@@ -379,7 +379,7 @@ if you want to include GraalVM substitutions in your applications, please add it
 </div>
 </div>
 <div class="sect1">
-<h2 id="_full_changelog">Full changelog</h2>
+<h2 id="_full_changelog"><a class="anchor" href="#_full_changelog"></a>Full changelog</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>You can get the full changelog of <a href="https://github.com/quarkusio/quarkus/releases/tag/3.3.0.CR1">3.3.0.CR1</a> and <a href="https://github.com/quarkusio/quarkus/releases/tag/3.3.0">3.3.0</a> on GitHub.</p>
@@ -387,7 +387,7 @@ if you want to include GraalVM substitutions in your applications, please add it
 </div>
 </div>
 <div class="sect1">
-<h2 id="_contributors">Contributors</h2>
+<h2 id="_contributors"><a class="anchor" href="#_contributors"></a>Contributors</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The Quarkus community is growing and has now <a href="https://github.com/quarkusio/quarkus/graphs/contributors">834 contributors</a>.
@@ -399,7 +399,7 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_come_join_us">Come Join Us</h2>
+<h2 id="_come_join_us"><a class="anchor" href="#_come_join_us"></a>Come Join Us</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>We value your feedback a lot so please report bugs, ask for improvements&#8230;&#8203; Let&#8217;s build something great together!</p>
@@ -438,7 +438,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-3-0-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#7e410d0b1c141b1d0a432f0b1f0c150b0d5b4c4e4d504d504e5b4c4e0c1b121b1f0d1b1a5b4c4e535b4c4e310e1b102a1b121b131b0a0c075b4c4e17130e0c11081b131b100a0d5b4c3d5b4c4e2c1b1f1d0a17081b5b4c4e331b0d0d1f191710195b4c4e2e0b120d1f0c5b4c4e1b060a1b100d171110581f130e451c111a07432f0b1f0c150b0d5b4c4e4d504d504e5b4c4e0c1b121b1f0d1b1a5b4c4e535b4c4e310e1b102a1b121b131b0a0c075b4c4e17130e0c11081b131b100a0d5b4c3d5b4c4e2c1b1f1d0a17081b5b4c4e331b0d0d1f191710195b4c4e2e0b120d1f0c5b4c4e1b060a1b100d1711105b4c4e160a0a0e0d4451510f0b1f0c150b0d501711511c121119510f0b1f0c150b0d534d534d534e530c1b121b1f0d1b1a51" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#cff0bcbaada5aaacbbf29ebaaebda4babceafdfffce1fce1ffeafdffbdaaa3aaaebcaaabeafdffe2eafdff80bfaaa19baaa3aaa2aabbbdb6eafdffa6a2bfbda0b9aaa2aaa1bbbceafd8ceafdff9daaaeacbba6b9aaeafdff82aabcbcaea8a6a1a8eafdff9fbaa3bcaebdeafdffaab7bbaaa1bca6a0a1e9aea2bff4ada0abb6f29ebaaebda4babceafdfffce1fce1ffeafdffbdaaa3aaaebcaaabeafdffe2eafdff80bfaaa19baaa3aaa2aabbbdb6eafdffa6a2bfbda0b9aaa2aaa1bbbceafd8ceafdff9daaaeacbba6b9aaeafdff82aabcbcaea8a6a1a8eafdff9fbaa3bcaebdeafdffaab7bbaaa1bca6a0a1eafdffa7bbbbbfbcf5e0e0bebaaebda4babce1a6a0e0ada3a0a8e0bebaaebda4babce2fce2fce2ffe2bdaaa3aaaebcaaabe0" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

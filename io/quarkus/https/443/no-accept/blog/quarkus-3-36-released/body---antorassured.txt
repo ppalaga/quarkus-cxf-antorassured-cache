@@ -218,7 +218,7 @@
 </ul>
 </div>
 <div class="sect1">
-<h2 id="_update">Update</h2>
+<h2 id="_update"><a class="anchor" href="#_update"></a>Update</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>To update to Quarkus 3.36, we recommend updating to the latest version of the Quarkus CLI and run:</p>
@@ -237,10 +237,10 @@
 </div>
 </div>
 <div class="sect1">
-<h2 id="_whats_new">What&#8217;s new?</h2>
+<h2 id="_whats_new"><a class="anchor" href="#_whats_new"></a>What&#8217;s new?</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_quarkus_signals">Quarkus Signals</h3>
+<h3 id="_quarkus_signals"><a class="anchor" href="#_quarkus_signals"></a>Quarkus Signals</h3>
 <div class="paragraph">
 <p>Quarkus Signals is a new experimental extension that enables application components to interact in a loosely coupled fashion through emitting and receiving signals.</p>
 </div>
@@ -274,7 +274,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="_embedded_dependency_sboms">Embedded dependency SBOMs</h3>
+<h3 id="_embedded_dependency_sboms"><a class="anchor" href="#_embedded_dependency_sboms"></a>Embedded dependency SBOMs</h3>
 <div class="paragraph">
 <p>Quarkus now supports embedding dependency SBOMs (Software Bill of Materials) into built applications and exposing them via an endpoint (<code>/.well-known/sbom</code> by default).</p>
 </div>
@@ -286,7 +286,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="_oidc_spiffe_client_authentication">OIDC SPIFFE client authentication</h3>
+<h3 id="_oidc_spiffe_client_authentication"><a class="anchor" href="#_oidc_spiffe_client_authentication"></a>OIDC SPIFFE client authentication</h3>
 <div class="paragraph">
 <p>Quarkus now supports using SPIFFE JWT tokens for client authentication between Quarkus OIDC and providers such as Keycloak.</p>
 </div>
@@ -295,7 +295,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="_arbitrary_keystoretruststore_types">Arbitrary keystore/truststore types</h3>
+<h3 id="_arbitrary_keystoretruststore_types"><a class="anchor" href="#_arbitrary_keystoretruststore_types"></a>Arbitrary keystore/truststore types</h3>
 <div class="paragraph">
 <p>The TLS registry now supports arbitrary keystore and truststore types (e.g. BCFKS) via a new <code>other</code> configuration group.
 You can configure them using <code>quarkus.tls.key-store.other.type=&lt;type&gt;</code> without writing code.</p>
@@ -305,14 +305,14 @@ You can configure them using <code>quarkus.tls.key-store.other.type=&lt;type&gt;
 </div>
 </div>
 <div class="sect2">
-<h3 id="_dynamic_json_field_additions_for_logging">Dynamic JSON field additions for logging</h3>
+<h3 id="_dynamic_json_field_additions_for_logging"><a class="anchor" href="#_dynamic_json_field_additions_for_logging"></a>Dynamic JSON field additions for logging</h3>
 <div class="paragraph">
 <p>A new <code>JsonProvider</code> SPI allows per-record dynamic JSON field additions to the JSON logging output.
 This enables you to enrich log records with custom fields dynamically at runtime.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_graphql_client_tls_reload">GraphQL client TLS reload</h3>
+<h3 id="_graphql_client_tls_reload"><a class="anchor" href="#_graphql_client_tls_reload"></a>GraphQL client TLS reload</h3>
 <div class="paragraph">
 <p>The GraphQL client now supports dynamic TLS configuration reloading.
 Previously, TLS configuration was only picked up when obtaining a new client instance, requiring a shorter CDI scope.
@@ -320,7 +320,7 @@ With this change, TLS reloads happen immediately and also work for application-s
 </div>
 </div>
 <div class="sect2">
-<h3 id="_platform_updates">Platform updates</h3>
+<h3 id="_platform_updates"><a class="anchor" href="#_platform_updates"></a>Platform updates</h3>
 <div class="paragraph">
 <p>Various Platform components were upgraded including:</p>
 </div>
@@ -350,7 +350,7 @@ With this change, TLS reloads happen immediately and also work for application-s
 </div>
 </div>
 <div class="sect1">
-<h2 id="_full_changelog">Full changelog</h2>
+<h2 id="_full_changelog"><a class="anchor" href="#_full_changelog"></a>Full changelog</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>You can get the full changelog of <a href="https://github.com/quarkusio/quarkus/releases/tag/3.36.0.CR1">3.36.0.CR1</a> and <a href="https://github.com/quarkusio/quarkus/releases/tag/3.36.0">3.36.0</a> on GitHub.</p>
@@ -358,7 +358,7 @@ With this change, TLS reloads happen immediately and also work for application-s
 </div>
 </div>
 <div class="sect1">
-<h2 id="_contributors">Contributors</h2>
+<h2 id="_contributors"><a class="anchor" href="#_contributors"></a>Contributors</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The Quarkus community is growing and has now <a href="https://github.com/quarkusio/quarkus/graphs/contributors">1197</a> contributors.
@@ -370,7 +370,7 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_come_join_us">Come Join Us</h2>
+<h2 id="_come_join_us"><a class="anchor" href="#_come_join_us"></a>Come Join Us</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>We value your feedback a lot so please report bugs, ask for improvements&#8230;&#8203; Let&#8217;s build something great together!</p>
@@ -409,7 +409,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-36-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#e2dd91978088878196dfb3978390899791c7d0d2d1ccd1d4c7d0d2cfc7d0d2b3978390899791c7d0d2b18b858c838e91c7d0a1c7d0d2878f808786868786c7d0d2b1a0adaf91c7d0a1c7d0d2adaba6a1c7d0d2b1b2aba4a4a7c7d0d28397968a878c968b8183968b8d8cc7d0a1c7d0d2838c86c7d0d28f8d9087c4838f92d9808d869bdfb3978390899791c7d0d2d1ccd1d4c7d0d2cfc7d0d2b3978390899791c7d0d2b18b858c838e91c7d0a1c7d0d2878f808786868786c7d0d2b1a0adaf91c7d0a1c7d0d2adaba6a1c7d0d2b1b2aba4a4a7c7d0d28397968a878c968b8183968b8d8cc7d0a1c7d0d2838c86c7d0d28f8d9087c7d0d28a96969291d8cdcd93978390899791cc8b8dcd808e8d85cd93978390899791cfd1cfd1d4cf90878e8783918786cd" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#457a3630272f20263178143024372e3036607775766b767360777568607775143024372e3036607775162c222b242936607706607775202827202121202160777516070a08366077066077750a0c010660777516150c0303006077752430312d202b312c2624312c2a2b607706607775242b21607775282a3720632428357e272a213c78143024372e3036607775766b767360777568607775143024372e3036607775162c222b242936607706607775202827202121202160777516070a08366077066077750a0c010660777516150c0303006077752430312d202b312c2624312c2a2b607706607775242b21607775282a37206077752d313135367f6a6a343024372e30366b2c2a6a27292a226a343024372e303668766876736837202920243620216a" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

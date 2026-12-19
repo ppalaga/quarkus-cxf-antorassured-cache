@@ -232,7 +232,7 @@ The upcoming LTS will be branched from the 3.32 line, making this release the fo
 Your feedback at this stage is especially valuable.</p>
 </div>
 <div class="sect1">
-<h2 id="_update">Update</h2>
+<h2 id="_update"><a class="anchor" href="#_update"></a>Update</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>To update to Quarkus 3.32, we recommend updating to the latest version of the Quarkus CLI and run:</p>
@@ -251,10 +251,10 @@ Your feedback at this stage is especially valuable.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_whats_new">What&#8217;s new?</h2>
+<h2 id="_whats_new"><a class="anchor" href="#_whats_new"></a>What&#8217;s new?</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_project_leyden_integration">Project Leyden integration</h3>
+<h3 id="_project_leyden_integration"><a class="anchor" href="#_project_leyden_integration"></a>Project Leyden integration</h3>
 <div class="paragraph">
 <p>Project Leyden brings Ahead-of-Time (AOT) compilation to the JVM.
 By recording class loading, class linking, and method profiling during a training run, you can generate an AOT cache file that the JVM can use for subsequent runs.</p>
@@ -299,13 +299,13 @@ the results are impressive given the minimal effort required:</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_graceful_shutdown">Graceful shutdown</h3>
+<h3 id="_graceful_shutdown"><a class="anchor" href="#_graceful_shutdown"></a>Graceful shutdown</h3>
 <div class="paragraph">
 <p>Several improvements were made to our HTTP graceful shutdown, thanks to some work from the Keycloak team.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_stork">Stork</h3>
+<h3 id="_stork"><a class="anchor" href="#_stork"></a>Stork</h3>
 <div class="paragraph">
 <p>Quarkus applications can now automatically register to Consul, using the Stork extension.</p>
 </div>
@@ -314,7 +314,7 @@ the results are impressive given the minimal effort required:</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_security">Security</h3>
+<h3 id="_security"><a class="anchor" href="#_security"></a>Security</h3>
 <div class="paragraph">
 <p>As usual, this version comes with new security features and enhancements:</p>
 </div>
@@ -336,13 +336,13 @@ the results are impressive given the minimal effort required:</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_google_cloud_function">Google Cloud Function</h3>
+<h3 id="_google_cloud_function"><a class="anchor" href="#_google_cloud_function"></a>Google Cloud Function</h3>
 <div class="paragraph">
 <p>The Google Cloud Function framework has been updated to 2.0.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_platform_updates">Platform updates</h3>
+<h3 id="_platform_updates"><a class="anchor" href="#_platform_updates"></a>Platform updates</h3>
 <div class="paragraph">
 <p>We updated Camel Quarkus to Camel Quarkus 3.32.
 For more information, see the <a href="https://camel.apache.org/blog/2026/02/camel-quarkus-3.32.0/">announcement</a>.</p>
@@ -357,7 +357,7 @@ Since we forgot to include the 3.31.1 release notes in previous Quarkus announce
 </div>
 </div>
 <div class="sect1">
-<h2 id="_full_changelog">Full changelog</h2>
+<h2 id="_full_changelog"><a class="anchor" href="#_full_changelog"></a>Full changelog</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>You can get the full changelog of <a href="https://github.com/quarkusio/quarkus/releases/tag/3.32.0.CR1">3.32.0.CR1</a>, <a href="https://github.com/quarkusio/quarkus/releases/tag/3.32.0">3.32.0</a>, and <a href="https://github.com/quarkusio/quarkus/releases/tag/3.32.1">3.32.1</a> on GitHub.</p>
@@ -365,7 +365,7 @@ Since we forgot to include the 3.31.1 release notes in previous Quarkus announce
 </div>
 </div>
 <div class="sect1">
-<h2 id="_contributors">Contributors</h2>
+<h2 id="_contributors"><a class="anchor" href="#_contributors"></a>Contributors</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The Quarkus community is growing and has now <a href="https://github.com/quarkusio/quarkus/graphs/contributors">1163 contributors</a>.
@@ -377,7 +377,7 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_come_join_us">Come Join Us</h2>
+<h2 id="_come_join_us"><a class="anchor" href="#_come_join_us"></a>Come Join Us</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>We value your feedback a lot so please report bugs, ask for improvements&#8230;&#8203; Let&#8217;s build something great together!</p>
@@ -416,7 +416,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-32-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#f8c78b8d9a929d9b8cc5a98d998a938d8bddcac8cbd6cbcaddcac8d5ddcac8a88a97929d9b8cddcac8b49d819c9d96ddcac891968c9d9f8a998c919796ddcabbddcac895978a9dddcac89f8a999b9d9e8d94ddcac88b908d8c9c978f96ddcabbddcac8998d8c9795998c919bddcac8bb97968b8d94ddcac88a9d9f918b8c8a998c919796ddcac899969cddcac895978a9dddcac9de999588c39a979c81c5a98d998a938d8bddcac8cbd6cbcaddcac8d5ddcac8a88a97929d9b8cddcac8b49d819c9d96ddcac891968c9d9f8a998c919796ddcabbddcac895978a9dddcac89f8a999b9d9e8d94ddcac88b908d8c9c978f96ddcabbddcac8998d8c9795998c919bddcac8bb97968b8d94ddcac88a9d9f918b8c8a998c919796ddcac899969cddcac895978a9dddcac9ddcac8908c8c888bc2d7d7898d998a938d8bd69197d79a94979fd7898d998a938d8bd5cbd5cbcad58a9d949d998b9d9cd7" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#112e6264737b7472652c406470637a6462342321223f22233423213c34232141637e7b7472653423215d746875747f342321787f657476637065787e7f3423523423217c7e6374342321766370727477647d34232162796465757e667f3423523423217064657e7c70657872342321527e7f62647d342321637476786265637065787e7f342321707f753423217c7e637434232037707c612a737e75682c406470637a6462342321223f22233423213c34232141637e7b7472653423215d746875747f342321787f657476637065787e7f3423523423217c7e6374342321766370727477647d34232162796465757e667f3423523423217064657e7c70657872342321527e7f62647d342321637476786265637065787e7f342321707f753423217c7e637434232034232179656561622b3e3e606470637a64623f787e3e737d7e763e606470637a64623c223c22233c63747d74706274753e" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>

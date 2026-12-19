@@ -204,7 +204,7 @@ It still comes with the following notable features:</p>
 </ul>
 </div>
 <div class="sect1">
-<h2 id="_update">Update</h2>
+<h2 id="_update"><a class="anchor" href="#_update"></a>Update</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>To update to Quarkus 3.38, we recommend updating to the latest version of the Quarkus CLI and run:</p>
@@ -223,10 +223,10 @@ It still comes with the following notable features:</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_whats_new">What&#8217;s new?</h2>
+<h2 id="_whats_new"><a class="anchor" href="#_whats_new"></a>What&#8217;s new?</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_weight_based_eviction_for_hibernate_second_level_caffeine_cache_regions">Weight-based eviction for Hibernate second level Caffeine cache regions</h3>
+<h3 id="_weight_based_eviction_for_hibernate_second_level_caffeine_cache_regions"><a class="anchor" href="#_weight_based_eviction_for_hibernate_second_level_caffeine_cache_regions"></a>Weight-based eviction for Hibernate second level Caffeine cache regions</h3>
 <div class="paragraph">
 <p>Quarkus 3.38 introduces support for weight-based (memory) eviction for Hibernate second level cache Caffeine cache regions.</p>
 </div>
@@ -236,9 +236,9 @@ With weight-based eviction, you can now configure eviction based on the estimate
 </div>
 </div>
 <div class="sect2">
-<h3 id="_quarkus_platform">Quarkus Platform</h3>
+<h3 id="_quarkus_platform"><a class="anchor" href="#_quarkus_platform"></a>Quarkus Platform</h3>
 <div class="sect3">
-<h4 id="_quarkus_http_problem">Quarkus HTTP Problem</h4>
+<h4 id="_quarkus_http_problem"><a class="anchor" href="#_quarkus_http_problem"></a>Quarkus HTTP Problem</h4>
 <div class="paragraph">
 <p><a href="https://github.com/quarkiverse/quarkus-http-problem">Quarkus HTTP Problem</a> has been added to the Quarkus Platform.</p>
 </div>
@@ -250,7 +250,7 @@ With weight-based eviction, you can now configure eviction based on the estimate
 </div>
 </div>
 <div class="sect3">
-<h4 id="_component_upgrades">Component upgrades</h4>
+<h4 id="_component_upgrades"><a class="anchor" href="#_component_upgrades"></a>Component upgrades</h4>
 <div class="paragraph">
 <p>Various Platform components were upgraded including:</p>
 </div>
@@ -290,7 +290,7 @@ With weight-based eviction, you can now configure eviction based on the estimate
 </div>
 </div>
 <div class="sect1">
-<h2 id="_full_changelog">Full changelog</h2>
+<h2 id="_full_changelog"><a class="anchor" href="#_full_changelog"></a>Full changelog</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>You can get the full changelog of <a href="https://github.com/quarkusio/quarkus/releases/tag/3.38.0.CR1">3.38.0.CR1</a> and <a href="https://github.com/quarkusio/quarkus/releases/tag/3.38.0">3.38.0</a> on GitHub.</p>
@@ -298,7 +298,7 @@ With weight-based eviction, you can now configure eviction based on the estimate
 </div>
 </div>
 <div class="sect1">
-<h2 id="_contributors">Contributors</h2>
+<h2 id="_contributors"><a class="anchor" href="#_contributors"></a>Contributors</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The Quarkus community is growing and has now <a href="https://github.com/quarkusio/quarkus/graphs/contributors">1213</a> contributors.
@@ -310,7 +310,7 @@ Many many thanks to each and everyone of them.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_come_join_us">Come Join Us</h2>
+<h2 id="_come_join_us"><a class="anchor" href="#_come_join_us"></a>Come Join Us</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>We value your feedback a lot so please report bugs, ask for improvements&#8230;&#8203; Let&#8217;s build something great together!</p>
@@ -349,7 +349,7 @@ Many many thanks to each and everyone of them.</p>
   <a class="share-reddit" href="http://www.reddit.com/submit?url=https://quarkus.io/blog/quarkus-3-38-released/" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Reddit" >
     <i class="fa-brands fa-square-reddit fa-xl"></i>
   </a>
-  <a class="share-email" href="/cdn-cgi/l/email-protection#cff0bcbaada5aaacbbf29ebaaebda4babceafdfffce1fcf7eafdffe2eafdff98aaa6a8a7bbe2adaebcaaabeafdffaab9a6acbba6a0a1eafdffa9a0bdeafdff87a6adaabda1aebbaaeafdffbcaaaca0a1abeafdffa3aab9aaa3eafdff8caea9a9aaa6a1aaeafdffacaeaca7aaeafd8ceafdffaea1abeafdffa2a0bdaae9aea2bff4ada0abb6f29ebaaebda4babceafdfffce1fcf7eafdffe2eafdff98aaa6a8a7bbe2adaebcaaabeafdffaab9a6acbba6a0a1eafdffa9a0bdeafdff87a6adaabda1aebbaaeafdffbcaaaca0a1abeafdffa3aab9aaa3eafdff8caea9a9aaa6a1aaeafdffacaeaca7aaeafd8ceafdffaea1abeafdffa2a0bdaaeafdffa7bbbbbfbcf5e0e0bebaaebda4babce1a6a0e0ada3a0a8e0bebaaebda4babce2fce2fcf7e2bdaaa3aaaebcaaabe0" title="Share via Email">
+  <a class="share-email" href="/cdn-cgi/l/email-protection#08377b7d6a626d6b7c35597d697a637d7b2d3a383b263b302d3a38252d3a385f6d616f607c256a697b6d6c2d3a386d7e616b7c6167662d3a386e677a2d3a3840616a6d7a66697c6d2d3a387b6d6b67666c2d3a38646d7e6d642d3a384b696e6e6d61666d2d3a386b696b606d2d3a4b2d3a3869666c2d3a3865677a6d2e696578336a676c7135597d697a637d7b2d3a383b263b302d3a38252d3a385f6d616f607c256a697b6d6c2d3a386d7e616b7c6167662d3a386e677a2d3a3840616a6d7a66697c6d2d3a387b6d6b67666c2d3a38646d7e6d642d3a384b696e6e6d61666d2d3a386b696b606d2d3a4b2d3a3869666c2d3a3865677a6d2d3a38607c7c787b322727797d697a637d7b266167276a64676f27797d697a637d7b253b253b30257a6d646d697b6d6c27" title="Share via Email">
     <i class="fa-solid fa-envelope fa-xl"></i>
   </a>
 </div>
