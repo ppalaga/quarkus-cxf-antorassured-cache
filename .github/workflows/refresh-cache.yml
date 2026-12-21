@@ -55,6 +55,14 @@ jobs:
         restore-keys: |
           ${{ runner.os }}-maven-
 
+    - name: Cache ~/.m2/wrapper/dists
+      uses: actions/cache@v6
+      with:
+        path: ~/.m2/wrapper/dists
+        key: ${{ runner.os }}-maven-wrapper-${{ hashFiles('.mvn/wrapper/maven-wrapper.properties') }}
+        restore-keys: |
+          ${{ runner.os }}-maven-wrapper-
+
     - name: Build quarkus-cxf branches and run docs tests
       id: build
       env:
