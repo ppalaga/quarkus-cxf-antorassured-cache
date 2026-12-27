@@ -83,13 +83,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/releases/tag/*name" data-turbo-transient>
   <meta name="route-controller" content="releases" data-turbo-transient>
   <meta name="route-action" content="show" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:a7a37188-9b6d-6e17-a47e-f77035f478fe">
+  <meta name="fetch-nonce" content="v2:6673186c-9004-ce69-b315-ba17f1a39761">
 
     
   <meta name="current-catalog-service-hash" content="6f13f31f798a93a6b08d3be0727120e9af35851fac7b9c620d6cf9a70068c136">
 
 
-  <meta name="request-id" content="E421:2BDDD0:14B2F9B:17D403E:6B2E49B7" data-pjax-transient="true"/><meta name="html-safe-nonce" content="597db0ac64cb6d0dfa0d001b25f7029e6d1a71d0ec5380a0c4e2aca0b5b0008f" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiJFNDIxOjJCREREMDoxNEIyRjlCOjE3RDQwM0U6NkIyRTQ5QjciLCJ2aXNpdG9yX2lkIjoiNjc1NTIyOTczMTUxNjIwNTQ3MCIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="3da0f2dffd5748cbf391af3c5f0348773c539b0b7559b5d2dbbd7e3f1cc129e9" data-pjax-transient="true"/>
+  <meta name="request-id" content="473D:2F439F:16CB534:31EF0FD:6B30E8CB" data-pjax-transient="true"/><meta name="html-safe-nonce" content="f69e9a5941855159f495c61f223c19eaf230c51031c59652a8ddb0288f3d8fa1" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiI0NzNEOjJGNDM5RjoxNkNCNTM0OjMxRUYwRkQ6NkIzMEU4Q0IiLCJ2aXNpdG9yX2lkIjoiNDAzMjAxMTMwNTI0MDAyOTM1MCIsInJlZ2lvbl9lZGdlIjoid2VzdHVzMiIsInJlZ2lvbl9yZW5kZXIiOiJ3ZXN0dXMyIn0=" data-pjax-transient="true"/><meta name="visitor-hmac" content="894661476e751f2757243577e6e128cd60eef25421122d33c721780ac580dd9d" data-pjax-transient="true"/>
 
 
     <meta name="hovercard-subject-tag" content="repository:146574907" data-turbo-transient>
@@ -274,10 +274,10 @@ Recursion replaced by iteration with D..." />
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-812a45f3-d78a-4b95-8ff0-0933da2d3acb" aria-labelledby="tooltip-4a07372d-6b45-4189-903c-b7cf68e4b91c" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-9d1f016a-e5c9-4c7e-af8c-bf57650dfe7b" aria-labelledby="tooltip-456d1f08-2cdd-4a0c-b330-a0f2af2640c6" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-4a07372d-6b45-4189-903c-b7cf68e4b91c" for="icon-button-812a45f3-d78a-4b95-8ff0-0933da2d3acb" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-456d1f08-2cdd-4a0c-b330-a0f2af2640c6" for="icon-button-9d1f016a-e5c9-4c7e-af8c-bf57650dfe7b" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -429,9 +429,9 @@ Recursion replaced by iteration with D..." />
       </div>
   </div>
   <div class="d-flex tmp-mb-3" data-pjax="#repo-content-pjax-container" data-turbo-frame="repo-content-turbo-frame">
-                    <select-panel id="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5" anchor-align="start" anchor-side="outside-bottom" data-select-variant="single" data-fetch-strategy="eventually_local" data-open-on-load="false" data-view-component="true">
+                    <select-panel id="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336" anchor-align="start" anchor-side="outside-bottom" data-select-variant="single" data-fetch-strategy="eventually_local" data-open-on-load="false" data-view-component="true">
   <dialog-helper>
-    <button id="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-button" aria-controls="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-dialog" aria-haspopup="dialog" aria-expanded="false" type="button" data-view-component="true" class="Button--secondary Button--small Button">  <span class="Button-content">
+    <button id="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-button" aria-controls="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-dialog" aria-haspopup="dialog" aria-expanded="false" type="button" data-view-component="true" class="Button--secondary Button--small Button">  <span class="Button-content">
     <span class="Button-label">Compare</span>
       <span class="Button-visual Button-trailingVisual">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down">
@@ -441,17 +441,17 @@ Recursion replaced by iteration with D..." />
   </span>
 </button>
 
-    <dialog id="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-dialog" aria-labelledby="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-dialog-title" data-target="select-panel.dialog" style="position: absolute;" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-small-portrait">
+    <dialog id="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-dialog" aria-labelledby="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-dialog-title" data-target="select-panel.dialog" style="position: absolute;" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-small-portrait">
       <div data-view-component="true" class="Overlay-header Overlay-header--divided">
   <div class="Overlay-headerContentWrap">
     <div class="Overlay-titleWrap">
-      <h1 class="Overlay-title " id="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-dialog-title">
+      <h1 class="Overlay-title " id="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-dialog-title">
         Choose a tag to compare
       </h1>
         
     </div>
     <div class="Overlay-actionWrap">
-      <button data-close-dialog-id="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-dialog" aria-label="Close" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+      <button data-close-dialog-id="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-dialog" aria-label="Close" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg></button>
     </div>
@@ -469,9 +469,9 @@ Recursion replaced by iteration with D..." />
                   <h2 class="f6 text-normal">Sorry, something went wrong.</h2>
 </p>
 </div></div></x-banner>            </div>
-            <remote-input aria-owns="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-body" data-target="select-panel.remoteInput" data-view-component="true">
+            <remote-input aria-owns="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-body" data-target="select-panel.remoteInput" data-view-component="true">
                 <primer-text-field class="FormControl width-full FormControl--fullWidth">
-      <label for="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-filter" id="label-6261f08b-3bfc-4f07-ac0e-3dc56ea07592" class="sr-only FormControl-label position-absolute sr-only FormControl-label">
+      <label for="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-filter" id="label-7d41b626-a263-4c05-8feb-b58884342ee5" class="sr-only FormControl-label position-absolute sr-only FormControl-label">
         Filter
 </label>    
   <div class="FormControl-input-wrap FormControl-input-wrap--leadingVisual">
@@ -487,9 +487,9 @@ Recursion replaced by iteration with D..." />
 </span>
       </span>
     
-      <input id="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-filter" type="search" autofocus="autofocus" data-target="primer-text-field.inputElement select-panel.filterInputTextField" aria-describedby="validation-6261f08b-3bfc-4f07-ac0e-3dc56ea07592" class="form-control FormControl-input FormControl-medium" name="filter" />
+      <input id="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-filter" type="search" autofocus="autofocus" data-target="primer-text-field.inputElement select-panel.filterInputTextField" aria-describedby="validation-7d41b626-a263-4c05-8feb-b58884342ee5" class="form-control FormControl-input FormControl-medium" name="filter" />
 </div>
-      <div class="FormControl-inlineValidation" id="validation-6261f08b-3bfc-4f07-ac0e-3dc56ea07592" hidden="hidden">
+      <div class="FormControl-inlineValidation" id="validation-7d41b626-a263-4c05-8feb-b58884342ee5" hidden="hidden">
   <span class="FormControl-inlineValidation--visual" data-target="primer-text-field.validationSuccessIcon" hidden><svg aria-hidden="true" data-component="Octicon" height="12" viewBox="0 0 12 12" version="1.1" width="12" data-view-component="true" class="octicon octicon-check-circle-fill">
     <path d="M6 0a6 6 0 1 1 0 12A6 6 0 0 1 6 0Zm-.705 8.737L9.63 4.403 8.392 3.166 5.295 6.263l-1.7-1.702L2.356 5.8l2.938 2.938Z"></path>
 </svg></span>
@@ -505,10 +505,10 @@ Recursion replaced by iteration with D..." />
         <focus-group direction="vertical" mnemonics retain>
           <live-region data-target="select-panel.liveRegion"></live-region>
           <div data-fetch-strategy="eventually_local" data-target="select-panel.list" data-view-component="true">
-            <div id="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-body">
-                <include-fragment data-target="select-panel.includeFragment" loading="lazy" src="/eclipse-ee4j/metro-saaj/refs?tag_name=3.0.6&amp;experimental=1" accept="text/fragment+html" data-nonce="v2:a7a37188-9b6d-6e17-a47e-f77035f478fe" data-view-component="true">
+            <div id="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-body">
+                <include-fragment data-target="select-panel.includeFragment" loading="lazy" src="/eclipse-ee4j/metro-saaj/refs?tag_name=3.0.6&amp;experimental=1" accept="text/fragment+html" data-nonce="v2:6673186c-9004-ce69-b315-ba17f1a39761" data-view-component="true">
   
-                  <div id="select-panel-cb03fe0d-ff48-4349-b44f-d78a127ee3d5-list" aria-disabled="true" aria-busy="true" data-view-component="true" class="SelectPanel-loadingPanel mt-2 tmp-mt-2 mb-2 tmp-mb-2 d-flex flex-items-start flex-justify-center text-center">
+                  <div id="select-panel-c1b8df5c-6b7f-4dd8-b64a-75c672219336-list" aria-disabled="true" aria-busy="true" data-view-component="true" class="SelectPanel-loadingPanel mt-2 tmp-mt-2 mb-2 tmp-mb-2 d-flex flex-items-start flex-justify-center text-center">
                     <div data-hide-on-error class="pt-2">
                       <span data-target="select-panel.bodySpinner" data-view-component="true">
   <svg aria-label="Loading content..." style="box-sizing: content-box; color: var(--color-icon-primary);" width="32" height="32" viewBox="0 0 16 16" fill="none" role="img" data-view-component="true" class="anim-rotate">
@@ -642,7 +642,7 @@ Recursion replaced by iteration with D..." />
       <span title="2" data-view-component="true" class="Counter">2</span>
     </span>
 </summary>
-      <div data-view-component="true">      <include-fragment loading="lazy" src="https://github.com/eclipse-ee4j/metro-saaj/releases/expanded_assets/3.0.6" data-nonce="v2:a7a37188-9b6d-6e17-a47e-f77035f478fe" data-view-component="true">
+      <div data-view-component="true">      <include-fragment loading="lazy" src="https://github.com/eclipse-ee4j/metro-saaj/releases/expanded_assets/3.0.6" data-nonce="v2:6673186c-9004-ce69-b315-ba17f1a39761" data-view-component="true">
   
         <span data-view-component="true">
   <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="32" height="32" viewBox="0 0 16 16" fill="none" aria-hidden="true" data-view-component="true" class="anim-rotate">
@@ -672,7 +672,7 @@ Recursion replaced by iteration with D..." />
 
           <div class="d-flex flex-row flex-wrap flex-justify-between js-comment">
               <div data-view-component="true" class="comment-reactions js-reactions-container js-reaction-buttons-container social-reactions reactions-container d-flex">
-  <!-- '"` --><!-- </textarea></xmp> --></option></form><form class="js-pick-reaction" data-turbo="false" action="/eclipse-ee4j/metro-saaj/reactions" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="put" autocomplete="off" /><input type="hidden" name="authenticity_token" value="UXh-ze3qh3GNtr5nbDVVZKGoNHOQHAPt_P9FDrKBPNJqmCFf2-EovAlUAaK5DXezbl5-gDApKQaISL7CTAPSIg" autocomplete="off" />
+  <!-- '"` --><!-- </textarea></xmp> --></option></form><form class="js-pick-reaction" data-turbo="false" action="/eclipse-ee4j/metro-saaj/reactions" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="put" autocomplete="off" /><input type="hidden" name="authenticity_token" value="jxGWSOz7ClzKR1xy_wIIgddJ3tdrebi9xYiwGqeM57B8Cdf8QVpJDvaojz0_wRNjRXBE5ojjtsmLMALJQBhLWg" autocomplete="off" />
     <input type="hidden" name="input[subjectId]" value="RE_kwDOCLyOO84T9zS8">
     <div  class="js-comment-reactions-options d-flex flex-items-center flex-row flex-wrap">
       <div class="js-reactions-container">

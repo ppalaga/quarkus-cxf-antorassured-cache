@@ -83,13 +83,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/releases/tag/*name" data-turbo-transient>
   <meta name="route-controller" content="releases" data-turbo-transient>
   <meta name="route-action" content="show" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:3611d928-b661-6a81-e6c6-e7a0bf13f289">
+  <meta name="fetch-nonce" content="v2:be941417-4dbe-3547-5134-4893406e51b1">
 
     
   <meta name="current-catalog-service-hash" content="6f13f31f798a93a6b08d3be0727120e9af35851fac7b9c620d6cf9a70068c136">
 
 
-  <meta name="request-id" content="E421:2BDDD0:14B404F:17D538D:6B2E49BD" data-pjax-transient="true"/><meta name="html-safe-nonce" content="597db0ac64cb6d0dfa0d001b25f7029e6d1a71d0ec5380a0c4e2aca0b5b0008f" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiJFNDIxOjJCREREMDoxNEI0MDRGOjE3RDUzOEQ6NkIyRTQ5QkQiLCJ2aXNpdG9yX2lkIjoiNjc1NTIyOTczMTUxNjIwNTQ3MCIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="c67c096ed450c010f1bdbaf666c5bb9846b355d8fc2374318e72a68925e76757" data-pjax-transient="true"/>
+  <meta name="request-id" content="473D:2F439F:16CB620:31EF2B7:6B30E8CF" data-pjax-transient="true"/><meta name="html-safe-nonce" content="f69e9a5941855159f495c61f223c19eaf230c51031c59652a8ddb0288f3d8fa1" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiI0NzNEOjJGNDM5RjoxNkNCNjIwOjMxRUYyQjc6NkIzMEU4Q0YiLCJ2aXNpdG9yX2lkIjoiNDAzMjAxMTMwNTI0MDAyOTM1MCIsInJlZ2lvbl9lZGdlIjoid2VzdHVzMiIsInJlZ2lvbl9yZW5kZXIiOiJ3ZXN0dXMyIn0=" data-pjax-transient="true"/><meta name="visitor-hmac" content="48f94a154226a9580840910b72595c2a5aa3c4a42eea1948daacb57fd3de9f17" data-pjax-transient="true"/>
 
 
     <meta name="hovercard-subject-tag" content="repository:18499671" data-turbo-transient>
@@ -274,10 +274,10 @@ Fix comparison in JAXBEqualsStrategy by @IvanJanssens in #660
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-b7006ba0-1944-42e2-a920-df565aab7a99" aria-labelledby="tooltip-455089eb-da96-4b6e-a5ab-93c38168e1ca" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-08a56d5e-e353-40ec-9664-28d6c2ce015b" aria-labelledby="tooltip-ddc42d6e-fc20-479a-a1bf-b9a533d5645f" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-455089eb-da96-4b6e-a5ab-93c38168e1ca" for="icon-button-b7006ba0-1944-42e2-a920-df565aab7a99" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-ddc42d6e-fc20-479a-a1bf-b9a533d5645f" for="icon-button-08a56d5e-e353-40ec-9664-28d6c2ce015b" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -425,9 +425,9 @@ Fix comparison in JAXBEqualsStrategy by @IvanJanssens in #660
       </div>
   </div>
   <div class="d-flex tmp-mb-3" data-pjax="#repo-content-pjax-container" data-turbo-frame="repo-content-turbo-frame">
-                    <select-panel id="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd" anchor-align="start" anchor-side="outside-bottom" data-select-variant="single" data-fetch-strategy="eventually_local" data-open-on-load="false" data-view-component="true">
+                    <select-panel id="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8" anchor-align="start" anchor-side="outside-bottom" data-select-variant="single" data-fetch-strategy="eventually_local" data-open-on-load="false" data-view-component="true">
   <dialog-helper>
-    <button id="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-button" aria-controls="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-dialog" aria-haspopup="dialog" aria-expanded="false" type="button" data-view-component="true" class="Button--secondary Button--small Button">  <span class="Button-content">
+    <button id="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-button" aria-controls="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-dialog" aria-haspopup="dialog" aria-expanded="false" type="button" data-view-component="true" class="Button--secondary Button--small Button">  <span class="Button-content">
     <span class="Button-label">Compare</span>
       <span class="Button-visual Button-trailingVisual">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down">
@@ -437,17 +437,17 @@ Fix comparison in JAXBEqualsStrategy by @IvanJanssens in #660
   </span>
 </button>
 
-    <dialog id="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-dialog" aria-labelledby="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-dialog-title" data-target="select-panel.dialog" style="position: absolute;" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-small-portrait">
+    <dialog id="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-dialog" aria-labelledby="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-dialog-title" data-target="select-panel.dialog" style="position: absolute;" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-small-portrait">
       <div data-view-component="true" class="Overlay-header Overlay-header--divided">
   <div class="Overlay-headerContentWrap">
     <div class="Overlay-titleWrap">
-      <h1 class="Overlay-title " id="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-dialog-title">
+      <h1 class="Overlay-title " id="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-dialog-title">
         Choose a tag to compare
       </h1>
         
     </div>
     <div class="Overlay-actionWrap">
-      <button data-close-dialog-id="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-dialog" aria-label="Close" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+      <button data-close-dialog-id="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-dialog" aria-label="Close" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg></button>
     </div>
@@ -465,9 +465,9 @@ Fix comparison in JAXBEqualsStrategy by @IvanJanssens in #660
                   <h2 class="f6 text-normal">Sorry, something went wrong.</h2>
 </p>
 </div></div></x-banner>            </div>
-            <remote-input aria-owns="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-body" data-target="select-panel.remoteInput" data-view-component="true">
+            <remote-input aria-owns="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-body" data-target="select-panel.remoteInput" data-view-component="true">
                 <primer-text-field class="FormControl width-full FormControl--fullWidth">
-      <label for="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-filter" id="label-6f15fe9e-1e04-46a1-8602-8fc6844f3919" class="sr-only FormControl-label position-absolute sr-only FormControl-label">
+      <label for="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-filter" id="label-c7869462-b051-4911-9b8a-e562ba447e30" class="sr-only FormControl-label position-absolute sr-only FormControl-label">
         Filter
 </label>    
   <div class="FormControl-input-wrap FormControl-input-wrap--leadingVisual">
@@ -483,9 +483,9 @@ Fix comparison in JAXBEqualsStrategy by @IvanJanssens in #660
 </span>
       </span>
     
-      <input id="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-filter" type="search" autofocus="autofocus" data-target="primer-text-field.inputElement select-panel.filterInputTextField" aria-describedby="validation-6f15fe9e-1e04-46a1-8602-8fc6844f3919" class="form-control FormControl-input FormControl-medium" name="filter" />
+      <input id="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-filter" type="search" autofocus="autofocus" data-target="primer-text-field.inputElement select-panel.filterInputTextField" aria-describedby="validation-c7869462-b051-4911-9b8a-e562ba447e30" class="form-control FormControl-input FormControl-medium" name="filter" />
 </div>
-      <div class="FormControl-inlineValidation" id="validation-6f15fe9e-1e04-46a1-8602-8fc6844f3919" hidden="hidden">
+      <div class="FormControl-inlineValidation" id="validation-c7869462-b051-4911-9b8a-e562ba447e30" hidden="hidden">
   <span class="FormControl-inlineValidation--visual" data-target="primer-text-field.validationSuccessIcon" hidden><svg aria-hidden="true" data-component="Octicon" height="12" viewBox="0 0 12 12" version="1.1" width="12" data-view-component="true" class="octicon octicon-check-circle-fill">
     <path d="M6 0a6 6 0 1 1 0 12A6 6 0 0 1 6 0Zm-.705 8.737L9.63 4.403 8.392 3.166 5.295 6.263l-1.7-1.702L2.356 5.8l2.938 2.938Z"></path>
 </svg></span>
@@ -501,10 +501,10 @@ Fix comparison in JAXBEqualsStrategy by @IvanJanssens in #660
         <focus-group direction="vertical" mnemonics retain>
           <live-region data-target="select-panel.liveRegion"></live-region>
           <div data-fetch-strategy="eventually_local" data-target="select-panel.list" data-view-component="true">
-            <div id="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-body">
-                <include-fragment data-target="select-panel.includeFragment" loading="lazy" src="/highsource/jaxb-tools/refs?tag_name=4.0.13&amp;experimental=1" accept="text/fragment+html" data-nonce="v2:3611d928-b661-6a81-e6c6-e7a0bf13f289" data-view-component="true">
+            <div id="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-body">
+                <include-fragment data-target="select-panel.includeFragment" loading="lazy" src="/highsource/jaxb-tools/refs?tag_name=4.0.13&amp;experimental=1" accept="text/fragment+html" data-nonce="v2:be941417-4dbe-3547-5134-4893406e51b1" data-view-component="true">
   
-                  <div id="select-panel-f5ac056e-4642-454e-b494-cd16178d65cd-list" aria-disabled="true" aria-busy="true" data-view-component="true" class="SelectPanel-loadingPanel mt-2 tmp-mt-2 mb-2 tmp-mb-2 d-flex flex-items-start flex-justify-center text-center">
+                  <div id="select-panel-b03fba67-2586-4e84-8dfa-1f4554a5f9f8-list" aria-disabled="true" aria-busy="true" data-view-component="true" class="SelectPanel-loadingPanel mt-2 tmp-mt-2 mb-2 tmp-mb-2 d-flex flex-items-start flex-justify-center text-center">
                     <div data-hide-on-error class="pt-2">
                       <span data-target="select-panel.bodySpinner" data-view-component="true">
   <svg aria-label="Loading content..." style="box-sizing: content-box; color: var(--color-icon-primary);" width="32" height="32" viewBox="0 0 16 16" fill="none" role="img" data-view-component="true" class="anim-rotate">
@@ -721,7 +721,7 @@ Fix comparison in JAXBEqualsStrategy by @IvanJanssens in #660
       <span title="2" data-view-component="true" class="Counter">2</span>
     </span>
 </summary>
-      <div data-view-component="true">      <include-fragment loading="lazy" src="https://github.com/highsource/jaxb-tools/releases/expanded_assets/4.0.13" data-nonce="v2:3611d928-b661-6a81-e6c6-e7a0bf13f289" data-view-component="true">
+      <div data-view-component="true">      <include-fragment loading="lazy" src="https://github.com/highsource/jaxb-tools/releases/expanded_assets/4.0.13" data-nonce="v2:be941417-4dbe-3547-5134-4893406e51b1" data-view-component="true">
   
         <span data-view-component="true">
   <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="32" height="32" viewBox="0 0 16 16" fill="none" aria-hidden="true" data-view-component="true" class="anim-rotate">
@@ -751,7 +751,7 @@ Fix comparison in JAXBEqualsStrategy by @IvanJanssens in #660
 
           <div class="d-flex flex-row flex-wrap flex-justify-between js-comment">
               <div data-view-component="true" class="comment-reactions js-reactions-container js-reaction-buttons-container social-reactions reactions-container d-flex">
-  <!-- '"` --><!-- </textarea></xmp> --></option></form><form class="js-pick-reaction" data-turbo="false" action="/highsource/jaxb-tools/reactions" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="put" autocomplete="off" /><input type="hidden" name="authenticity_token" value="dEitg5-AJiKFeCBFiSbJU01P0P3TIU49AbswYthUhz2qUeQVzZoD1yU5qEZ8yP82bcZO1bcT_IC3m_XZ5O9QTA" autocomplete="off" />
+  <!-- '"` --><!-- </textarea></xmp> --></option></form><form class="js-pick-reaction" data-turbo="false" action="/highsource/jaxb-tools/reactions" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="put" autocomplete="off" /><input type="hidden" name="authenticity_token" value="dO5b3ps_x3KqxsIX4FkLUhf2COV9osdVMhBu-mH3_jr1ci9SbHnS-WdGJQeKrK-5i4g-J-jXMns7gpvvqfXZ_w" autocomplete="off" />
     <input type="hidden" name="input[subjectId]" value="RE_kwDOARpIV84S89Od">
     <div  class="js-comment-reactions-options d-flex flex-items-center flex-row flex-wrap">
       <div class="js-reactions-container">

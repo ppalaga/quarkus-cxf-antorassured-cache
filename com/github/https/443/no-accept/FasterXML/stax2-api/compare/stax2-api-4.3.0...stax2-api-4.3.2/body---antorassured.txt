@@ -84,13 +84,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/compare/:range" data-turbo-transient>
   <meta name="route-controller" content="compare" data-turbo-transient>
   <meta name="route-action" content="show" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:37051a83-54a8-a97a-0173-206e0ddb0b26">
+  <meta name="fetch-nonce" content="v2:a4fc24fe-4ca7-ffb1-0d55-f300b1518f59">
 
     
   <meta name="current-catalog-service-hash" content="ae870bc5e265a340912cde392f23dad3671a0a881730ffdadd82f2f57d81641b">
 
 
-  <meta name="request-id" content="E421:2BDDD0:14AE5E6:17CEBF3:6B2E49A1" data-pjax-transient="true"/><meta name="html-safe-nonce" content="597db0ac64cb6d0dfa0d001b25f7029e6d1a71d0ec5380a0c4e2aca0b5b0008f" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiJFNDIxOjJCREREMDoxNEFFNUU2OjE3Q0VCRjM6NkIyRTQ5QTEiLCJ2aXNpdG9yX2lkIjoiNjc1NTIyOTczMTUxNjIwNTQ3MCIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="ab03519911c2189fd128b8c99f1b49d9bd5930f3688df67c217dd2f735e47cab" data-pjax-transient="true"/>
+  <meta name="request-id" content="473D:2F439F:16CB0A9:31EE6F3:6B30E8B2" data-pjax-transient="true"/><meta name="html-safe-nonce" content="f69e9a5941855159f495c61f223c19eaf230c51031c59652a8ddb0288f3d8fa1" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiI0NzNEOjJGNDM5RjoxNkNCMEE5OjMxRUU2RjM6NkIzMEU4QjIiLCJ2aXNpdG9yX2lkIjoiNDAzMjAxMTMwNTI0MDAyOTM1MCIsInJlZ2lvbl9lZGdlIjoid2VzdHVzMiIsInJlZ2lvbl9yZW5kZXIiOiJ3ZXN0dXMyIn0=" data-pjax-transient="true"/><meta name="visitor-hmac" content="71e5bbb9c52dd8256c9b21d188f1c78e801e7f7b918c3b86a3bfebf77b1b409a" data-pjax-transient="true"/>
 
 
     <meta name="hovercard-subject-tag" content="repository:11225909" data-turbo-transient>
@@ -269,10 +269,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-04c925d9-b3c5-4d73-af67-ec78b528db02" aria-labelledby="tooltip-25879b22-b577-4787-8429-5d5b36234479" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-4510017c-f245-4af3-a973-261a3dddac79" aria-labelledby="tooltip-275b1771-c4d8-4748-9bf1-fecd78054461" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-25879b22-b577-4787-8429-5d5b36234479" for="icon-button-04c925d9-b3c5-4d73-af67-ec78b528db02" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-275b1771-c4d8-4748-9bf1-fecd78054461" for="icon-button-4510017c-f245-4af3-a973-261a3dddac79" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -431,7 +431,7 @@
 </summary>
 
   <details-menu class="select-menu-modal position-absolute" style="z-index: 99;" data-pjax src="/FasterXML/stax2-api/compare/repository-list?range=stax2-api-4.3.0...stax2-api-4.3.2&amp;repository=stax2-api&amp;selected=FasterXML%2Fstax2-api&amp;type=base&amp;user_id=FasterXML" preload>
-    <include-fragment data-nonce="v2:37051a83-54a8-a97a-0173-206e0ddb0b26" data-view-component="true">
+    <include-fragment data-nonce="v2:a4fc24fe-4ca7-ffb1-0d55-f300b1518f59" data-view-component="true">
   
       <div class="select-menu-blankslate select-menu-error" style="text-wrap: balance;">
         Failed to load repositories. Confirm that selected base ref is valid, then try again.
@@ -639,7 +639,7 @@
 </summary>
 
   <details-menu class="select-menu-modal position-absolute" style="z-index: 99;" data-pjax src="/FasterXML/stax2-api/compare/repository-list?range=stax2-api-4.3.0...stax2-api-4.3.2&amp;repository=stax2-api&amp;selected=FasterXML%2Fstax2-api&amp;type=head&amp;user_id=FasterXML" preload>
-    <include-fragment data-nonce="v2:37051a83-54a8-a97a-0173-206e0ddb0b26" data-view-component="true">
+    <include-fragment data-nonce="v2:a4fc24fe-4ca7-ffb1-0d55-f300b1518f59" data-view-component="true">
   
       <div class="select-menu-blankslate select-menu-error" style="text-wrap: balance;">
         Failed to load repositories. Confirm that selected head ref is valid, then try again.
@@ -856,7 +856,7 @@
 
 
         <div id="commits_bucket" class="commits_bucket ">
-            <include-fragment aria-label="Loading Commits" src="/FasterXML/stax2-api/compare/commit-list?range=stax2-api-4.3.0...stax2-api-4.3.2" data-nonce="v2:37051a83-54a8-a97a-0173-206e0ddb0b26" data-view-component="true">
+            <include-fragment aria-label="Loading Commits" src="/FasterXML/stax2-api/compare/commit-list?range=stax2-api-4.3.0...stax2-api-4.3.2" data-nonce="v2:a4fc24fe-4ca7-ffb1-0d55-f300b1518f59" data-view-component="true">
   
               <span data-view-component="true">
   <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="32" height="32" viewBox="0 0 16 16" fill="none" aria-hidden="true" data-view-component="true" class="tmp-my-3 mx-auto tmp-mx-auto d-block anim-rotate">
@@ -881,7 +881,7 @@
 </include-fragment>        </div>
 
   <div id="files_bucket" class="files-bucket d-none" >
-    <include-fragment aria-label="Loading Files" src="/FasterXML/stax2-api/compare/file-list?range=stax2-api-4.3.0...stax2-api-4.3.2" data-nonce="v2:37051a83-54a8-a97a-0173-206e0ddb0b26" data-view-component="true">
+    <include-fragment aria-label="Loading Files" src="/FasterXML/stax2-api/compare/file-list?range=stax2-api-4.3.0...stax2-api-4.3.2" data-nonce="v2:a4fc24fe-4ca7-ffb1-0d55-f300b1518f59" data-view-component="true">
   
       <div data-hide-on-error>
         <span data-view-component="true">

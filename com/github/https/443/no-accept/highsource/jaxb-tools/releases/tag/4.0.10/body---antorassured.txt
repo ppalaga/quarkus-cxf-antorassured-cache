@@ -83,13 +83,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/releases/tag/*name" data-turbo-transient>
   <meta name="route-controller" content="releases" data-turbo-transient>
   <meta name="route-action" content="show" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:44d3689f-589a-254c-886c-7cdea7e8a4cd">
+  <meta name="fetch-nonce" content="v2:6f109cbf-267c-0054-de5d-8fef71cd86e9">
 
     
   <meta name="current-catalog-service-hash" content="6f13f31f798a93a6b08d3be0727120e9af35851fac7b9c620d6cf9a70068c136">
 
 
-  <meta name="request-id" content="E421:2BDDD0:14B3D6B:17D503C:6B2E49BC" data-pjax-transient="true"/><meta name="html-safe-nonce" content="597db0ac64cb6d0dfa0d001b25f7029e6d1a71d0ec5380a0c4e2aca0b5b0008f" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiJFNDIxOjJCREREMDoxNEIzRDZCOjE3RDUwM0M6NkIyRTQ5QkMiLCJ2aXNpdG9yX2lkIjoiNjc1NTIyOTczMTUxNjIwNTQ3MCIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="3593e1326c0741b57d4e2e259a3f6299875ecd2da949785d6a858d6d99813f3d" data-pjax-transient="true"/>
+  <meta name="request-id" content="473D:2F439F:16CB5D0:31EF22E:6B30E8CE" data-pjax-transient="true"/><meta name="html-safe-nonce" content="f69e9a5941855159f495c61f223c19eaf230c51031c59652a8ddb0288f3d8fa1" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiI0NzNEOjJGNDM5RjoxNkNCNUQwOjMxRUYyMkU6NkIzMEU4Q0UiLCJ2aXNpdG9yX2lkIjoiNDAzMjAxMTMwNTI0MDAyOTM1MCIsInJlZ2lvbl9lZGdlIjoid2VzdHVzMiIsInJlZ2lvbl9yZW5kZXIiOiJ3ZXN0dXMyIn0=" data-pjax-transient="true"/><meta name="visitor-hmac" content="a5058470fa8518a1af9ffddb3ac69173e3d7186cf01da04e4aedd68f99013fde" data-pjax-transient="true"/>
 
 
     <meta name="hovercard-subject-tag" content="repository:18499671" data-turbo-transient>
@@ -274,10 +274,10 @@ This is a maintenance release of jaxb-tools, with plugin updates and dependency 
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-b752b28d-d8cb-412e-95e1-352e26da1243" aria-labelledby="tooltip-2109c27b-bed0-4012-81c9-6a4a8f4cdc8f" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-2339fc5e-3baa-4499-b52d-1a375ef9afa4" aria-labelledby="tooltip-06b5a241-8f52-43f6-b434-3a07d59a6525" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-2109c27b-bed0-4012-81c9-6a4a8f4cdc8f" for="icon-button-b752b28d-d8cb-412e-95e1-352e26da1243" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-06b5a241-8f52-43f6-b434-3a07d59a6525" for="icon-button-2339fc5e-3baa-4499-b52d-1a375ef9afa4" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -425,9 +425,9 @@ This is a maintenance release of jaxb-tools, with plugin updates and dependency 
       </div>
   </div>
   <div class="d-flex tmp-mb-3" data-pjax="#repo-content-pjax-container" data-turbo-frame="repo-content-turbo-frame">
-                    <select-panel id="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464" anchor-align="start" anchor-side="outside-bottom" data-select-variant="single" data-fetch-strategy="eventually_local" data-open-on-load="false" data-view-component="true">
+                    <select-panel id="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371" anchor-align="start" anchor-side="outside-bottom" data-select-variant="single" data-fetch-strategy="eventually_local" data-open-on-load="false" data-view-component="true">
   <dialog-helper>
-    <button id="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-button" aria-controls="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-dialog" aria-haspopup="dialog" aria-expanded="false" type="button" data-view-component="true" class="Button--secondary Button--small Button">  <span class="Button-content">
+    <button id="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-button" aria-controls="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-dialog" aria-haspopup="dialog" aria-expanded="false" type="button" data-view-component="true" class="Button--secondary Button--small Button">  <span class="Button-content">
     <span class="Button-label">Compare</span>
       <span class="Button-visual Button-trailingVisual">
           <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down">
@@ -437,17 +437,17 @@ This is a maintenance release of jaxb-tools, with plugin updates and dependency 
   </span>
 </button>
 
-    <dialog id="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-dialog" aria-labelledby="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-dialog-title" data-target="select-panel.dialog" style="position: absolute;" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-small-portrait">
+    <dialog id="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-dialog" aria-labelledby="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-dialog-title" data-target="select-panel.dialog" style="position: absolute;" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-small-portrait">
       <div data-view-component="true" class="Overlay-header Overlay-header--divided">
   <div class="Overlay-headerContentWrap">
     <div class="Overlay-titleWrap">
-      <h1 class="Overlay-title " id="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-dialog-title">
+      <h1 class="Overlay-title " id="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-dialog-title">
         Choose a tag to compare
       </h1>
         
     </div>
     <div class="Overlay-actionWrap">
-      <button data-close-dialog-id="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-dialog" aria-label="Close" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+      <button data-close-dialog-id="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-dialog" aria-label="Close" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg></button>
     </div>
@@ -465,9 +465,9 @@ This is a maintenance release of jaxb-tools, with plugin updates and dependency 
                   <h2 class="f6 text-normal">Sorry, something went wrong.</h2>
 </p>
 </div></div></x-banner>            </div>
-            <remote-input aria-owns="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-body" data-target="select-panel.remoteInput" data-view-component="true">
+            <remote-input aria-owns="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-body" data-target="select-panel.remoteInput" data-view-component="true">
                 <primer-text-field class="FormControl width-full FormControl--fullWidth">
-      <label for="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-filter" id="label-5b462f08-33ec-4462-9fc6-e79b9cc2cd80" class="sr-only FormControl-label position-absolute sr-only FormControl-label">
+      <label for="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-filter" id="label-d1a2213d-8e81-453e-b05a-0283fc2aaf18" class="sr-only FormControl-label position-absolute sr-only FormControl-label">
         Filter
 </label>    
   <div class="FormControl-input-wrap FormControl-input-wrap--leadingVisual">
@@ -483,9 +483,9 @@ This is a maintenance release of jaxb-tools, with plugin updates and dependency 
 </span>
       </span>
     
-      <input id="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-filter" type="search" autofocus="autofocus" data-target="primer-text-field.inputElement select-panel.filterInputTextField" aria-describedby="validation-5b462f08-33ec-4462-9fc6-e79b9cc2cd80" class="form-control FormControl-input FormControl-medium" name="filter" />
+      <input id="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-filter" type="search" autofocus="autofocus" data-target="primer-text-field.inputElement select-panel.filterInputTextField" aria-describedby="validation-d1a2213d-8e81-453e-b05a-0283fc2aaf18" class="form-control FormControl-input FormControl-medium" name="filter" />
 </div>
-      <div class="FormControl-inlineValidation" id="validation-5b462f08-33ec-4462-9fc6-e79b9cc2cd80" hidden="hidden">
+      <div class="FormControl-inlineValidation" id="validation-d1a2213d-8e81-453e-b05a-0283fc2aaf18" hidden="hidden">
   <span class="FormControl-inlineValidation--visual" data-target="primer-text-field.validationSuccessIcon" hidden><svg aria-hidden="true" data-component="Octicon" height="12" viewBox="0 0 12 12" version="1.1" width="12" data-view-component="true" class="octicon octicon-check-circle-fill">
     <path d="M6 0a6 6 0 1 1 0 12A6 6 0 0 1 6 0Zm-.705 8.737L9.63 4.403 8.392 3.166 5.295 6.263l-1.7-1.702L2.356 5.8l2.938 2.938Z"></path>
 </svg></span>
@@ -501,10 +501,10 @@ This is a maintenance release of jaxb-tools, with plugin updates and dependency 
         <focus-group direction="vertical" mnemonics retain>
           <live-region data-target="select-panel.liveRegion"></live-region>
           <div data-fetch-strategy="eventually_local" data-target="select-panel.list" data-view-component="true">
-            <div id="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-body">
-                <include-fragment data-target="select-panel.includeFragment" loading="lazy" src="/highsource/jaxb-tools/refs?tag_name=4.0.10&amp;experimental=1" accept="text/fragment+html" data-nonce="v2:44d3689f-589a-254c-886c-7cdea7e8a4cd" data-view-component="true">
+            <div id="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-body">
+                <include-fragment data-target="select-panel.includeFragment" loading="lazy" src="/highsource/jaxb-tools/refs?tag_name=4.0.10&amp;experimental=1" accept="text/fragment+html" data-nonce="v2:6f109cbf-267c-0054-de5d-8fef71cd86e9" data-view-component="true">
   
-                  <div id="select-panel-685070b0-aee6-40ad-ac59-21c7d5ac3464-list" aria-disabled="true" aria-busy="true" data-view-component="true" class="SelectPanel-loadingPanel mt-2 tmp-mt-2 mb-2 tmp-mb-2 d-flex flex-items-start flex-justify-center text-center">
+                  <div id="select-panel-8d2537d8-7f6c-45e6-a44a-7e5018532371-list" aria-disabled="true" aria-busy="true" data-view-component="true" class="SelectPanel-loadingPanel mt-2 tmp-mt-2 mb-2 tmp-mb-2 d-flex flex-items-start flex-justify-center text-center">
                     <div data-hide-on-error class="pt-2">
                       <span data-target="select-panel.bodySpinner" data-view-component="true">
   <svg aria-label="Loading content..." style="box-sizing: content-box; color: var(--color-icon-primary);" width="32" height="32" viewBox="0 0 16 16" fill="none" role="img" data-view-component="true" class="anim-rotate">
@@ -721,7 +721,7 @@ This is a maintenance release of jaxb-tools, with plugin updates and dependency 
       <span title="2" data-view-component="true" class="Counter">2</span>
     </span>
 </summary>
-      <div data-view-component="true">      <include-fragment loading="lazy" src="https://github.com/highsource/jaxb-tools/releases/expanded_assets/4.0.10" data-nonce="v2:44d3689f-589a-254c-886c-7cdea7e8a4cd" data-view-component="true">
+      <div data-view-component="true">      <include-fragment loading="lazy" src="https://github.com/highsource/jaxb-tools/releases/expanded_assets/4.0.10" data-nonce="v2:6f109cbf-267c-0054-de5d-8fef71cd86e9" data-view-component="true">
   
         <span data-view-component="true">
   <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="32" height="32" viewBox="0 0 16 16" fill="none" aria-hidden="true" data-view-component="true" class="anim-rotate">
@@ -751,7 +751,7 @@ This is a maintenance release of jaxb-tools, with plugin updates and dependency 
 
           <div class="d-flex flex-row flex-wrap flex-justify-between js-comment">
               <div data-view-component="true" class="comment-reactions js-reactions-container js-reaction-buttons-container social-reactions reactions-container d-flex">
-  <!-- '"` --><!-- </textarea></xmp> --></option></form><form class="js-pick-reaction" data-turbo="false" action="/highsource/jaxb-tools/reactions" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="put" autocomplete="off" /><input type="hidden" name="authenticity_token" value="UMGxkZPOgQBJAeFaHS95uISlrP85RbYMilsSZgs87J-dp58ARMc9Cu3MXHH7MIvShKGRrD03u7iFJXPA3iRkuA" autocomplete="off" />
+  <!-- '"` --><!-- </textarea></xmp> --></option></form><form class="js-pick-reaction" data-turbo="false" action="/highsource/jaxb-tools/reactions" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="put" autocomplete="off" /><input type="hidden" name="authenticity_token" value="gpnj8-q6nw_GMB8dIz6dafx28kBEFwwVHfHVXn79pkyqIA12UUIkzTIgp0oPoC7spLCl1dq-OaQTYEmjhF4Apg" autocomplete="off" />
     <input type="hidden" name="input[subjectId]" value="RE_kwDOARpIV84Oqpxq">
     <div  class="js-comment-reactions-options d-flex flex-items-center flex-row flex-wrap">
       <div class="js-reactions-container">
