@@ -105,13 +105,13 @@
   <meta name="route-pattern" content="/_view_fragments/issues/show/:user_id/:repository/:id/issue_layout(.:format)" data-turbo-transient>
   <meta name="route-controller" content="voltron_issues_fragments" data-turbo-transient>
   <meta name="route-action" content="issue_layout" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:402e6627-70b6-6e01-f48d-459d45254c66">
+  <meta name="fetch-nonce" content="v2:19e7fed8-4901-2b01-48cb-5e807fc4bf66">
 
     
   <meta name="current-catalog-service-hash" content="81bb79d38c15960b92d99bca9288a9108c7a47b18f2423d0f6438c5b7bcd2114">
 
 
-  <meta name="request-id" content="0401:26C14D:1294075:15A644E:6B2F9403" data-pjax-transient="true"/><meta name="html-safe-nonce" content="1c56b7c10bd2b5f49fb3ed2c046f7a22b5419fe352031f30dd81a423cc6797de" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiIwNDAxOjI2QzE0RDoxMjk0MDc1OjE1QTY0NEU6NkIyRjk0MDMiLCJ2aXNpdG9yX2lkIjoiNTkzMzY5MzEwMzAxMTUwMTA1MiIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="9fc63510847d11c5bdb46071d839ffd45468b81195c2c2cdb07b1a15645064e7" data-pjax-transient="true"/>
+  <meta name="request-id" content="4C70:160A07:1900BED:1D6968A:6B324CC6" data-pjax-transient="true"/><meta name="html-safe-nonce" content="42b39825e2b47fe03f8913feaa02b66b0d040894851aacd0e72e4a7df43b9c03" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiI0QzcwOjE2MEEwNzoxOTAwQkVEOjFENjk2OEE6NkIzMjRDQzYiLCJ2aXNpdG9yX2lkIjoiNDEzODcxMTA1NzUxNTU2NDIyMiIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-pjax-transient="true"/><meta name="visitor-hmac" content="728a9e157bb8fb98221f08ed5b2516bd1bde5be30a9d6d333769ad3a7c560478" data-pjax-transient="true"/>
 
 
     <meta name="hovercard-subject-tag" content="issue:1745353308" data-turbo-transient>
@@ -174,7 +174,7 @@
 
   <meta name="turbo-cache-control" content="no-preview" data-turbo-transient="">
 
-      <meta name="voltron-timing" value="726">
+      <meta name="voltron-timing" value="600">
   <meta name="go-import" content="github.com/quarkiverse/quarkus-cxf git https://github.com/quarkiverse/quarkus-cxf.git">
 
   <meta name="octolytics-dimension-user_id" content="69191779" /><meta name="octolytics-dimension-user_login" content="quarkiverse" /><meta name="octolytics-dimension-repository_id" content="308083529" /><meta name="octolytics-dimension-repository_nwo" content="quarkiverse/quarkus-cxf" /><meta name="octolytics-dimension-repository_public" content="true" /><meta name="octolytics-dimension-repository_is_fork" content="false" /><meta name="octolytics-dimension-repository_network_root_id" content="308083529" /><meta name="octolytics-dimension-repository_network_root_nwo" content="quarkiverse/quarkus-cxf" />
@@ -286,10 +286,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-1e7cc6e3-4b75-497b-adf7-b518f1d3e608" aria-labelledby="tooltip-f38ce220-ae59-45ee-bbdf-17e1774e6cd6" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-6a1e98d2-d78b-441e-a05e-1eb4f19fc99f" aria-labelledby="tooltip-8d461522-93a4-4aa6-8311-daca8d003e40" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-f38ce220-ae59-45ee-bbdf-17e1774e6cd6" for="icon-button-1e7cc6e3-4b75-497b-adf7-b518f1d3e608" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-8d461522-93a4-4aa6-8311-daca8d003e40" for="icon-button-6a1e98d2-d78b-441e-a05e-1eb4f19fc99f" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
