@@ -4,8 +4,14 @@ Project: woodstox
 === Releases ===
 ------------------------------------------------------------------------
 
-7.4.0 (not yet released)
+7.4.1 (not yet released)
 
+-
+
+7.4.0 (01-Jan-2027)
+
+#259: Grow `TextBuilder` buffers faster (attribute values, namespace URIs)
+ (reported by @winfriedgerlach)
 #282: Remove deprecated, never-supported property `WstxInputProperties.P_VALIDATE_TEXT_CHARS`
 #313: Improve performance of `BasicStreamReader.readTextSecondary()` by using bulk-copy
  (contributed by @winfriedgerlach)
@@ -77,8 +83,24 @@ Project: woodstox
 #389: Report undefined ids referenced by default values of `IDREF`/`IDREFS` attributes
   in DTD validation (only explicit attribute values were checked)
   (also fix element names in "Unexpected root element" validation error message)
-- Update to `oss-parent` v80 for latest Maven plug-in versions
-- Update to `stax2-api` 4.3.3 (from 4.3.1)
+#391: Fix skipping of DTD comments that are empty or start with a hyphen (`<!---->`,
+  `<!---x-->`) when `XMLInputFactory.SUPPORT_DTD` is disabled: were reported as invalid
+  (also retain public id of the main document in `Location`s, including SAX `Locator`;
+   return configured value of `namespace-prefixes` from `WstxSAXParser.getFeature()`;
+   and do not count namespace declarations as attributes if that feature is disabled
+   for a reused parser)
+#392: Make `WstxSAXParserFactory` honor `setNamespaceAware()`: was ignored, so parsers
+  were always namespace-aware unless matching SAX feature was set
+#394: Retain public id of `SAXSource`, and of any `Source` with only a system id, in `Location`s
+#395: Use encoding explicitly set for `SAXSource` or `Stax2Source` when reading bytes: was ignored
+  (also fix BOM detection for `Stax2ByteArraySource` with non-zero offset)
+#396: Improve decoding of byte streams with explicit encoding, via `createXMLStreamReader(InputStream, String)`
+  and SAX: detect byte order, handle XML 1.1 linefeeds, BOM of short documents
+  (also fix failure for UTF-16/UTF-32 if read ends within a character of xml declaration)
+#400: Implement new `XMLStreamWriter2.writeRaw()` overloads of `stax2-api` 4.4.0
+  (allow leaving start element open)
+- Update to `oss-parent` v81 for latest Maven plug-in versions
+- Update to `stax2-api` 4.4.0 (from 4.3.1)
 
 7.3.0 (28-Sep-2026)
 
